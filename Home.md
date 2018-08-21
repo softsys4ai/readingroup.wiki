@@ -1,5 +1,8 @@
 Welcome to our reading group!
 
+## Acknowledgement
+This reading group was inspired by the well-organized reading group at CMU led by Christian Kaestner and Gabriel Ferreira (https://github.com/cmuvariability/PaperReadingGroup/wiki) and ML reading group at Imperial (http://wp.doc.ic.ac.uk/sml/machine-learning-reading-group/) and we just want to replicate a similar experience at USC. 
+
 The paper reading group meets weekly during the semester to discuss papers in the areas of systems, software engineering, and machine learning. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
 
 Each week we will discuss a different paper. The paper to discuss is announced about one week in advance by the organizer. All participants are expected to read the paper before the meeting. It is recommended to take notes about insights, questions, and other points potentially worth discussing.
@@ -12,10 +15,6 @@ The goals of the reading group are:
 * Practice of leading group discussions
 
 The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
-
-# Acknowledgement
-Pooyan was inspired by the well-organized reading group at CMU led by Christian Kaestner and Gabriel Ferreira and just want to replicate a similar experience at USC, more info at:
-https://github.com/cmuvariability/PaperReadingGroup/wiki
 
 **Time and location: Monday 11:00 am in CSE Department, RM 2265.**
 

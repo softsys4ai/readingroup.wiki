@@ -6,6 +6,8 @@ Organizer: Yang Ren (yren at email.sc.edu)
 
 Subscribe for announcements on the `mlreadingroup` slack channel: https://join.slack.com/t/mlreadingroup/shared_invite/enQtNDE5MzkwMzcxODcyLTYwNWRmNGRmZDQzMjVmMWIyNGJmOGY0ZWQxNDhiOWYwYjdmOGMzZTY5YWNhMWM1MDVhMzJiNjA1YmRkNjhiYWQ
 
+Subscribe for announcements on the systems-ml-readinggroup@mail.cse.sc.edu mailing list by sending an email to the organizer.
+
 # Agenda
 
 ## September 10 2018

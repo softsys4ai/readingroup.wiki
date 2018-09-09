@@ -27,7 +27,7 @@ Subscribe for announcements:
 # Agenda
 
 ## September 17 2018
-TBA. **Moderator: Rui**
+Mishra, Nikita, Connor Imes, John D. Lafferty, and Henry Hoffmann. ["CALOREE: learning control for predictable latency and low energy."](https://people.cs.uchicago.edu/~hankhoffmann/caloree.pdf) In Proceedings of the Twenty-Third International Conference on Architectural Support for Programming Languages and Operating Systems, pp. 184-198. ACM, 2018.
 
 ## September 10 2018
 Gunawi, Haryadi S., Mingzhe Hao, Tanakorn Leesatapornwongsa, Tiratat Patana-anake, Thanh Do, Jeffry Adityatama, Kurnia J. Eliazar et al. ["What bugs live in the cloud? a study of 3000+ issues in cloud systems."](http://ucare.cs.uchicago.edu/pdf/socc14-cbs.pdf) In Proceedings of the ACM Symposium on Cloud Computing, pp. 1-14. ACM, 2014. **Moderator: Yang**

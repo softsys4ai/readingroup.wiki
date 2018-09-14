@@ -26,7 +26,7 @@ Subscribe for announcements:
 
 # Agenda
 
-## September 17 2018
+## September 24 2018
 Mishra, Nikita, Connor Imes, John D. Lafferty, and Henry Hoffmann. ["CALOREE: learning control for predictable latency and low energy."](https://people.cs.uchicago.edu/~hankhoffmann/caloree.pdf) In Proceedings of the Twenty-Third International Conference on Architectural Support for Programming Languages and Operating Systems, pp. 184-198. ACM, 2018. **Moderator: Shahriar**
 
 ## September 10 2018

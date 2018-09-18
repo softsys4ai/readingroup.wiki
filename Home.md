@@ -26,6 +26,9 @@ Subscribe for announcements:
 
 # Agenda
 
+## October 1 2018
+Brown, David Bingham, Michael Vaughn, Ben Liblit, and Thomas Reps. ["The care and feeding of wild-caught mutants."](http://pages.cs.wisc.edu/~liblit/fse-2017/fse-2017.pdf) In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 511-522. ACM, 2017. **Moderator: Alireza Salahirad**
+
 ## September 24 2018
 Mishra, Nikita, Connor Imes, John D. Lafferty, and Henry Hoffmann. ["CALOREE: learning control for predictable latency and low energy."](https://people.cs.uchicago.edu/~hankhoffmann/caloree.pdf) In Proceedings of the Twenty-Third International Conference on Architectural Support for Programming Languages and Operating Systems, pp. 184-198. ACM, 2018. **Moderator: Shahriar**
 

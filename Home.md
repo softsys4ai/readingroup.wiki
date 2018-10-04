@@ -26,6 +26,9 @@ Subscribe for announcements:
 
 # Agenda
 
+## October 8 2018
+Blasi, Arianna, Alberto Goffi, Konstantin Kuznetsov, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè, and Sergio Delgado Castellanos. ["Translating code comments to procedure specifications"](https://homes.cs.washington.edu/~mernst/pubs/comments-specs-issta2018.pdf ) In Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis, pp. 242-253. ACM, 2018. **Moderator: Gregory Gay**
+
 ## October 1 2018
 Brown, David Bingham, Michael Vaughn, Ben Liblit, and Thomas Reps. ["The care and feeding of wild-caught mutants."](http://pages.cs.wisc.edu/~liblit/fse-2017/fse-2017.pdf) In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 511-522. ACM, 2017. **Moderator: Alireza Salahirad**
 

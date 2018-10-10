@@ -26,6 +26,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## October 15 2018
+Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Alex Graves et al. ["Human-level control through deep reinforcement learning."](https://www.nature.com/articles/nature14236.pdf
+) Nature 518, no. 7540 (2015): 529. **Moderator: Yuxiang Sun**
+
 ## October 8 2018
 Blasi, Arianna, Alberto Goffi, Konstantin Kuznetsov, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè, and Sergio Delgado Castellanos. ["Translating code comments to procedure specifications"](https://homes.cs.washington.edu/~mernst/pubs/comments-specs-issta2018.pdf ) In Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis, pp. 242-253. ACM, 2018. **Moderator: Gregory Gay**
 

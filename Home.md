@@ -20,8 +20,6 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 Organizer: Yang Ren (yren at email.sc.edu)
 
 Subscribe for announcements: 
-* **Slack:** https://join.slack.com/t/mlreadingroup/shared_invite/enQtNDE5MzkwMzcxODcyLTYwNWRmNGRmZDQzMjVmMWIyNGJmOGY0ZWQxNDhiOWYwYjdmOGMzZTY5YWNhMWM1MDVhMzJiNjA1YmRkNjhiYWQ
-
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda

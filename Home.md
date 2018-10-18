@@ -25,7 +25,7 @@ Subscribe for announcements:
 # Agenda
 
 ## October 22 2018
-Hangl, Simon, Sebastian Stabinger, and Justus Piater. ["Autonomous skill-centric testing using deep learning."](https://arxiv.org/pdf/1703.00835.pdf) In Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on, pp. 95-102. IEEE, 2017. **Moderator: Jason O'Kane**
+Hangl, Simon, Sebastian Stabinger, and Justus Piater. ["Autonomous skill-centric testing using deep learning."](https://arxiv.org/pdf/1703.00835.pdf) In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 95-102. IEEE, 2017. **Moderator: Jason O'Kane**
 
 ## October 15 2018
 Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Alex Graves et al. ["Human-level control through deep reinforcement learning."](https://www.nature.com/articles/nature14236.pdf

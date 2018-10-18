@@ -24,12 +24,15 @@ Subscribe for announcements:
 
 # Agenda
 
+## October 22 2018
+Hangl, Simon, Sebastian Stabinger, and Justus Piater. ["Autonomous skill-centric testing using deep learning."](https://arxiv.org/pdf/1703.00835.pdf) In Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on, pp. 95-102. IEEE, 2017. **Moderator: Jason O'Kane**
+
 ## October 15 2018
 Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Alex Graves et al. ["Human-level control through deep reinforcement learning."](https://www.nature.com/articles/nature14236.pdf
 ) Nature 518, no. 7540 (2015): 529. **Moderator: Yuxiang Sun**
 
 ## October 8 2018
-Blasi, Arianna, Alberto Goffi, Konstantin Kuznetsov, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè, and Sergio Delgado Castellanos. ["Translating code comments to procedure specifications"](https://homes.cs.washington.edu/~mernst/pubs/comments-specs-issta2018.pdf ) In Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis, pp. 242-253. ACM, 2018. **Moderator: Gregory Gay**
+Blasi, Arianna, Alberto Goffi, Konstantin Kuznetsov, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè, and Sergio Delgado Castellanos. ["Translating code comments to procedure specifications"](https://homes.cs.washington.edu/~mernst/pubs/comments-specs-issta2018.pdf) In Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis, pp. 242-253. ACM, 2018. **Moderator: Gregory Gay**
 
 ## October 1 2018
 Brown, David Bingham, Michael Vaughn, Ben Liblit, and Thomas Reps. ["The care and feeding of wild-caught mutants."](http://pages.cs.wisc.edu/~liblit/fse-2017/fse-2017.pdf) In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 511-522. ACM, 2017. **Moderator: Alireza Salahirad**

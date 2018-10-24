@@ -24,6 +24,9 @@ Subscribe for announcements:
 
 # Agenda
 
+## October 29 2018
+Pei, Kexin, Yinzhi Cao, Junfeng Yang, and Suman Jana. ["Deepxplore: Automated whitebox testing of deep learning systems."](https://arxiv.org/pdf/1705.06640.pdf) In Proceedings of the 26th Symposium on Operating Systems Principles (SOSP), pp. 1-18. ACM, 2017. **Moderator: Hussein Almulla**
+
 ## October 22 2018
 Hangl, Simon, Sebastian Stabinger, and Justus Piater. ["Autonomous skill-centric testing using deep learning."](https://arxiv.org/pdf/1703.00835.pdf) In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 95-102. IEEE, 2017. **Moderator: Jason O'Kane**
 

@@ -24,6 +24,9 @@ Subscribe for announcements:
 
 # Agenda
 
+## Nov 5 2018
+Negrinho, Renato, and Geoff Gordon. ["Deeparchitect: Automatically designing and training deep architectures."](https://arxiv.org/pdf/1704.08792.pdf) arXiv preprint arXiv:1704.08792, 2017. **Moderator: Rui Xin**
+
 ## October 29 2018
 Pei, Kexin, Yinzhi Cao, Junfeng Yang, and Suman Jana. ["Deepxplore: Automated whitebox testing of deep learning systems."](https://arxiv.org/pdf/1705.06640.pdf) In Proceedings of the 26th Symposium on Operating Systems Principles (SOSP), pp. 1-18. ACM, 2017. **Moderator: Hussein Almulla**
 

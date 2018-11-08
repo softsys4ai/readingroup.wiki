@@ -25,6 +25,9 @@ Subscribe for announcements:
 # Agenda
 
 ## Nov 5 2018
+Venkataraman, Shivaram, Zongheng Yang, Michael J. Franklin, Benjamin Recht, and Ion Stoica. ["Ernest: Efficient Performance Prediction for Large-Scale Advanced Analytics."](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-venkataraman.pdf) In NSDI, pp. 363-378. 2016. **Moderator: Edward Tsien**
+
+## Nov 5 2018
 Negrinho, Renato, and Geoff Gordon. ["Deeparchitect: Automatically designing and training deep architectures."](https://arxiv.org/pdf/1704.08792.pdf) arXiv preprint arXiv:1704.08792, 2017. **Moderator: Rui Xin**
 
 ## October 29 2018

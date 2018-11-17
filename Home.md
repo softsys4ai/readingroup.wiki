@@ -27,7 +27,7 @@ Subscribe for announcements:
 ## Nov 19 2018
 Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, Achmad Imam Kistijantoro. ["Understanding and Auto-Adjusting Performance-Sensitive Configurations."](https://people.cs.uchicago.edu/~hankhoffmann/autoconf.pdf) **Moderator: YANG REN**
 
-## Nov 5 2018
+## Nov 12 2018
 Venkataraman, Shivaram, Zongheng Yang, Michael J. Franklin, Benjamin Recht, and Ion Stoica. ["Ernest: Efficient Performance Prediction for Large-Scale Advanced Analytics."](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-venkataraman.pdf) In NSDI, pp. 363-378. 2016. **Moderator: Edward Tsien**
 
 ## Nov 5 2018

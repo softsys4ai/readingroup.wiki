@@ -25,7 +25,7 @@ Subscribe for announcements:
 # Agenda
 
 ## Nov 26 2018
-Adnan Darwiche. 2018. [Human-level intelligence or animal-like abilities?]((http://reasoning.cs.ucla.edu/fetch.php?id=174&type=pdf)). Commun. ACM 61, 10 (September 2018), 56-67. **Moderator: Marco Valtorta**
+Adnan Darwiche. 2018. [Human-level intelligence or animal-like abilities?](http://reasoning.cs.ucla.edu/fetch.php?id=174&type=pdf). Commun. ACM 61, 10 (September 2018), 56-67. **Moderator: Marco Valtorta**
 
 ## Nov 19 2018
 Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, Achmad Imam Kistijantoro. ["Understanding and Auto-Adjusting Performance-Sensitive Configurations."](https://people.cs.uchicago.edu/~hankhoffmann/autoconf.pdf) **Moderator: YANG REN**

@@ -24,6 +24,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## Dec 3 2018
+
+Pearl, Judea, and Elias Bareinboim. ["Transportability of causal and statistical relations: A formal approach."](http://ftp.cs.ucla.edu/pub/stat_ser/r372-a.pdf) In Proceedings of the 25th AAAI Conference on Artificial Intelligence, 2011. **Moderator: Mohammad Ali Javidian**
+
 ## Nov 26 2018
 Adnan Darwiche. 2018. [Human-level intelligence or animal-like abilities?](http://reasoning.cs.ucla.edu/fetch.php?id=174&type=pdf). Commun. ACM 61, 10 (September 2018), 56-67. **Moderator: Marco Valtorta**
 

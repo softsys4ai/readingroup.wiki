@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Dec 17 2018
+
+Liam Li, Kevin Jamieson, Afshin Rostamizadeh, Ekaterina Gonina, Moritz Hardt, Benjamin Recht, and Ameet Talwalkar. ["Massively Parallel Hyperparameter Tuning"](https://arxiv.org/pdf/1810.05934.pdf) 
+**Moderator: Shahriar**
+
 ## Dec 3 2018
 
 Pearl, Judea, and Elias Bareinboim. ["Transportability of causal and statistical relations: A formal approach."](http://ftp.cs.ucla.edu/pub/stat_ser/r372-a.pdf) In Proceedings of the 25th AAAI Conference on Artificial Intelligence, 2011. **Moderator: Mohammad Ali Javidian**

@@ -26,7 +26,6 @@ Subscribe for announcements:
 
 ## Jan 7 2019
 Machado, Marlos C., Marc G. Bellemare, Erik Talvitie, Joel Veness, Matthew Hausknecht, and Michael Bowling. ["Revisiting the arcade learning environment: Evaluation protocols and open problems for general agents."]
-(https://arxiv.org/pdf/1709.06009.pdf)
 Journal of Artificial Intelligence Research 61 (2018): 523-562.
 **Moderator: Yuxiang Sun**
 

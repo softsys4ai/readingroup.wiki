@@ -25,7 +25,7 @@ Subscribe for announcements:
 # Agenda
 
 ## Jan 7 2019
-Machado, Marlos C., Marc G. Bellemare, Erik Talvitie, Joel Veness, Matthew Hausknecht, and Michael Bowling. ["Massively Parallel Hyperparameter Tuning"]
+Machado, Marlos C., Marc G. Bellemare, Erik Talvitie, Joel Veness, Matthew Hausknecht, and Michael Bowling. ["Revisiting the arcade learning environment: Evaluation protocols and open problems for general agents"]
 Journal of Artificial Intelligence Research 61 (2018): 523-562.
 **Moderator: Yuxiang Sun**
 

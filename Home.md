@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Jan 14 2019
+Ardelean, Dan, Amer Diwan, and Chandra Erdman. ["Performance Analysis of Cloud Applications"](https://www.usenix.org/system/files/conference/nsdi18/nsdi18-ardelean.pdf) 
+In 15th USENIX Symposium on Networked Systems Design and Implementation (NSDI 18). USENIX Association, 2018.
+**Moderator: Jianhai Su**
+
 ## Jan 7 2019
 Machado, Marlos C., Marc G. Bellemare, Erik Talvitie, Joel Veness, Matthew Hausknecht, and Michael Bowling. ["Revisiting the arcade learning environment: Evaluation protocols and open problems for general agents"](https://arxiv.org/pdf/1709.06009.pdf) 
 Journal of Artificial Intelligence Research 61 (2018): 523-562.

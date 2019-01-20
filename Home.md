@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Jan 21 2019
+Zhao, Yanpeng, Yetian Chen, Kewei Tu, and Jin Tian. ["Curriculum learning of Bayesian network structures"](http://proceedings.mlr.press/v45/Zhao15a.pdf) 
+In Asian Conference on Machine Learning, pp. 269-284. 2016.
+**Moderator: Mohammad Ali Javidian**
+
 ## Jan 14 2019
 Ardelean, Dan, Amer Diwan, and Chandra Erdman. ["Performance Analysis of Cloud Applications"](https://www.usenix.org/system/files/conference/nsdi18/nsdi18-ardelean.pdf) 
 In 15th USENIX Symposium on Networked Systems Design and Implementation (NSDI 18). USENIX Association, 2018.

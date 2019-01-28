@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Jan 27 2019
+Machalica, Mateusz, Alex Samylkin, Meredith Porth, and Satish Chandra. ["Predictive Test Selection"](https://arxiv.org/pdf/1810.05286.pdf) 
+In ICSE 2019.
+**Moderator: Alireza**
+
 ## Jan 21 2019
 Zhao, Yanpeng, Yetian Chen, Kewei Tu, and Jin Tian. ["Curriculum learning of Bayesian network structures"](http://proceedings.mlr.press/v45/Zhao15a.pdf) 
 In Asian Conference on Machine Learning, pp. 269-284. 2016.

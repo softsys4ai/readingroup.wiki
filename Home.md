@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Feb 4 2019
+Han, Xue, Tingting Yu, and David Lo. ["PerfLearner: learning from bug reports to understand and generate performance test frames"](https://dl.acm.org/citation.cfm?id=3238204) 
+In Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering, pp. 17-28. ACM, 2018.
+**Moderator: Yang Ren**
+
 ## Jan 27 2019
 Machalica, Mateusz, Alex Samylkin, Meredith Porth, and Satish Chandra. ["Predictive Test Selection"](https://arxiv.org/pdf/1810.05286.pdf) 
 In ICSE 2019.

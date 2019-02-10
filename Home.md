@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Feb 11 2019
+Mammadli, Rahim, Felix Wolf, and Ali Jannesari. ["The Art of Getting Deep Neural Networks in Shape."](https://dl.acm.org/citation.cfm?id=3291053) 
+ACM Transactions on Architecture and Code Optimization (TACO) 15, no. 4 (2019): 62.
+**Moderator: RUI XIN**
+
 ## Feb 4 2019
 Han, Xue, Tingting Yu, and David Lo. ["PerfLearner: learning from bug reports to understand and generate performance test frames"](https://dl.acm.org/citation.cfm?id=3238204) 
 In Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering, pp. 17-28. ACM, 2018.

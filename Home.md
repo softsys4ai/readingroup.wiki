@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Mar 4 2019
+Baker, Bowen, Otkrist Gupta, Nikhil Naik, and Ramesh Raskar. ["Designing neural network architectures using reinforcement learning."](https://arxiv.org/pdf/1611.02167) 
+International Conference on Learning Representations (ICLR), 2017.
+**Moderator: Jianhai Su**
+
 ## Feb 25 2019
 Majumdar, Abhinandan, Leonardo Piga, Indrani Paul, Joseph L. Greathouse, Wei Huang, and David H. Albonesi. ["Dynamic gpgpu power management using adaptive model predictive control."](https://www.computermachines.org/joe/publications/pdfs/hpca2017_gpgpu_mpc.pdf) 
 In 2017 IEEE International Symposium on High Performance Computer Architecture (HPCA), pp. 613-624. IEEE, 2017.

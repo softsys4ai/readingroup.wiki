@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Feb 25 2019
+Majumdar, Abhinandan, Leonardo Piga, Indrani Paul, Joseph L. Greathouse, Wei Huang, and David H. Albonesi. ["Dynamic gpgpu power management using adaptive model predictive control."](https://www.computermachines.org/joe/publications/pdfs/hpca2017_gpgpu_mpc.pdf) 
+In 2017 IEEE International Symposium on High Performance Computer Architecture (HPCA), pp. 613-624. IEEE, 2017.
+**Moderator: Shahriar**
+
 ## Feb 11 2019
 Mammadli, Rahim, Felix Wolf, and Ali Jannesari. ["The Art of Getting Deep Neural Networks in Shape."](https://dl.acm.org/citation.cfm?id=3291053) 
 ACM Transactions on Architecture and Code Optimization (TACO) 15, no. 4 (2019): 62.

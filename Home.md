@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Mar 11 2019
+Pearl, Judea. ["The seven tools of causal inference, with reflections on machine learning."](https://dl.acm.org/citation.cfm?id=3241036) 
+Communications of the ACM 62, no. 3 (2019): 54-60.
+**Moderator: Marco Valtorta**
+
 ## Mar 4 2019
 Baker, Bowen, Otkrist Gupta, Nikhil Naik, and Ramesh Raskar. ["Designing neural network architectures using reinforcement learning."](https://arxiv.org/pdf/1611.02167) 
 International Conference on Learning Representations (ICLR), 2017.

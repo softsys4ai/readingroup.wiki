@@ -24,6 +24,12 @@ Subscribe for announcements:
 
 # Agenda
 
+## Mar 18 2019
+Kim, Jinhan, Robert Feldt, and Shin Yoo. ["Guiding deep learning system testing using surprise adequacy."](https://arxiv.org/abs/1808.08444) 
+Proceedings of the 41th International Conference on Software Engineering (ICSE), 2019.
+**Moderator: Ying**
+
+
 ## Mar 11 2019
 Pearl, Judea. ["The seven tools of causal inference, with reflections on machine learning."](https://dl.acm.org/citation.cfm?id=3241036) 
 Communications of the ACM 62, no. 3 (2019): 54-60.

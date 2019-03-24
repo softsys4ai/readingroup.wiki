@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Mar 25 2019
+Sciuto, Christian, Kaicheng Yu, Martin Jaggi, Claudiu Musat, and Mathieu Salzmann. ["Evaluating the Search Phase of Neural Architecture Search."](https://arxiv.org/pdf/1902.08142.pdf) 
+arXiv preprint arXiv:1902.08142 (2019).
+**Moderator: Rui**
+
 ## Mar 18 2019
 Kim, Jinhan, Robert Feldt, and Shin Yoo. ["Guiding deep learning system testing using surprise adequacy."](https://arxiv.org/abs/1808.08444) 
 Proceedings of the 41th International Conference on Software Engineering (ICSE), 2019.

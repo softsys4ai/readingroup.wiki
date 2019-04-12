@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## Apr 15 2019
+Van Seijen, Harm, Mehdi Fatemi, Joshua Romoff, Romain Laroche, Tavian Barnes, and Jeffrey Tsang. ["Hybrid reward architecture for reinforcement learning."](https://arxiv.org/pdf/1706.04208.pdf) 
+In Advances in Neural Information Processing Systems, pp. 5392-5402. 2017.
+**Moderator: Yuxiang**
+
 ## Mar 25 2019
 Sciuto, Christian, Kaicheng Yu, Martin Jaggi, Claudiu Musat, and Mathieu Salzmann. ["Evaluating the Search Phase of Neural Architecture Search."](https://arxiv.org/pdf/1902.08142.pdf) 
 arXiv preprint arXiv:1902.08142 (2019).

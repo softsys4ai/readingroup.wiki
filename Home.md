@@ -24,6 +24,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 06 2019
+Sen, Rajat, Kirthevasan Kandasamy, and Sanjay Shakkottai. ["Noisy Blackbox Optimization using Multi-fidelity Queries: A Tree Search Approach."](http://proceedings.mlr.press/v89/sen19a/sen19a.pdf) 
+In The 22nd International Conference on Artificial Intelligence and Statistics (AIStats), pp. 2096-2105. 2019.
+**Moderator: Jianhai**
+
 ## Apr 15 2019
 Van Seijen, Harm, Mehdi Fatemi, Joshua Romoff, Romain Laroche, Tavian Barnes, and Jeffrey Tsang. ["Hybrid reward architecture for reinforcement learning."](https://arxiv.org/pdf/1706.04208.pdf) 
 In Advances in Neural Information Processing Systems, pp. 5392-5402. 2017.

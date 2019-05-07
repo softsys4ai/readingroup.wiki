@@ -2,7 +2,7 @@ Welcome to our reading group!
 
 This reading group was inspired by the [SE reading group](https://github.com/cmuvariability/PaperReadingGroup/wiki) at CMU led by Christian Kaestner and Gabriel Ferreira and [ML reading group](http://wp.doc.ic.ac.uk/sml/machine-learning-reading-group/) at Imperial, and we just want to replicate a similar experience at USC. 
 
-The paper reading group meets weekly during the semester to discuss papers in the areas of **systems, software engineering, and machine learning**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
+The paper reading group meets weekly during the semester to discuss papers in the areas of **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
 
 Each week we will discuss a different paper. The paper to discuss is announced about one week in advance by the organizer. All participants are expected to read the paper before the meeting. It is recommended to take notes about insights, questions, and other points potentially worth discussing.
 

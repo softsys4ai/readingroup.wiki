@@ -25,6 +25,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 13 2019
+Borchani, Hanen, Ana M. Martínez, Andrés R. Masegosa, Helge Langseth, Thomas D. Nielsen, Antonio Salmerón, Antonio Fernández, Anders L. Madsen, and Ramón Sáez. ["Modeling concept drift: A probabilistic graphical model based approach."](http://repositorio.ual.es/bitstream/handle/10835/4861/ida_2015.pdf) 
+In International Symposium on Intelligent Data Analysis, pp. 72-83. Springer, Cham, 2015.
+**Moderator: Emad**
+
 ## May 06 2019
 Sen, Rajat, Kirthevasan Kandasamy, and Sanjay Shakkottai. ["Noisy Blackbox Optimization using Multi-fidelity Queries: A Tree Search Approach."](http://proceedings.mlr.press/v89/sen19a/sen19a.pdf) 
 In The 22nd International Conference on Artificial Intelligence and Statistics (AIStats), pp. 2096-2105. 2019.

@@ -25,6 +25,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 20 2019
+Neapolitan, Richard E. ["Learning bayesian networks: chapter 8 (Sections 8.1-8.2)"] 
+**Moderator: Marco**
+
 ## May 13 2019
 Borchani, Hanen, Ana M. Martínez, Andrés R. Masegosa, Helge Langseth, Thomas D. Nielsen, Antonio Salmerón, Antonio Fernández, Anders L. Madsen, and Ramón Sáez. ["Modeling concept drift: A probabilistic graphical model based approach."](http://repositorio.ual.es/bitstream/handle/10835/4861/ida_2015.pdf) 
 In International Symposium on Intelligent Data Analysis, pp. 72-83. Springer, Cham, 2015.

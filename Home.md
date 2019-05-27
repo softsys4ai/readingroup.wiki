@@ -25,6 +25,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 27 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 2 (Linear Algebra)"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Jianhai**
+
 ## May 20 2019
 Neapolitan, Richard E. ["Learning bayesian networks: chapter 8 (Sections 8.1-8.2)"] 
 **Moderator: Marco**

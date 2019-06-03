@@ -26,7 +26,7 @@ Subscribe for announcements:
 # Agenda
 
 ## Jun 3 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 2 (Probability and Information Theory)"](https://www.deeplearningbook.org/) MIT press, 2016.
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 3 (Probability and Information Theory)"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Shahriar**
 
 ## May 27 2019

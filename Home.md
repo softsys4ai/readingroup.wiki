@@ -25,6 +25,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## Jul 08 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Ying**
+
 ## Jul 01 2019
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Joshua**

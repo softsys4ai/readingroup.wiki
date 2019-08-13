@@ -25,6 +25,18 @@ Subscribe for announcements:
 
 # Agenda
 
+## Aug 12 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 7.6 onwards (Semi-supervised, multi-task learning, early stopping)"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Dr. Jamshidi**
+
+## Aug 5 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 7.2 - 7.5"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Shahriar**
+
+## Jul 29 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 7"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Ahmed**
+
 ## Jul 22 2019
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Ying**

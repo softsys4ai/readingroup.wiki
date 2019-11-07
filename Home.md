@@ -30,6 +30,11 @@ Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.
 **Moderator: Jianhai**
 
 
+## November 8 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.7 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Shahriar**
+
+
 ## Oct 11 2019
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Shahriar**

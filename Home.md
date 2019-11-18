@@ -18,7 +18,7 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 **Time and location: Monday 11:00 am in CSE Department, RM 2265.**
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* Contact person: Yang Ren (yren at email.sc.edu)
+* Contact person: Shahriar Iqbal (miqbal@email.sc.edu)
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.

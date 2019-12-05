@@ -26,6 +26,10 @@ Subscribe for announcements:
 # Agenda
 
 ## November 22 2019
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Shahriar**
+
+## November 22 2019
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Bharat**
 

@@ -26,7 +26,7 @@ Subscribe for announcements:
 # Agenda
 
 ## January 10 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.7 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.6 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Jianhai**
 
 ## November 22 2019

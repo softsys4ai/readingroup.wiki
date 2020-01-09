@@ -18,12 +18,16 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 **Time and location: Monday 11:00 am in CSE Department, RM 2265.**
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* Contact person: Shahriar Iqbal (miqbal@email.sc.edu)
+* Contact person: Jianhai Su (suj@email.sc.edu)
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+
+## January 10 2020
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.7 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Jianhai**
 
 ## November 22 2019
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.

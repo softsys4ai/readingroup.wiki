@@ -25,6 +25,13 @@ Subscribe for announcements:
 
 # Agenda
 
+
+## January 24 2020
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 11.5 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+**Moderator: Bharat**
+
+
+
 ## January 24 2020
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 11 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
 **Moderator: Shahriar**

@@ -25,6 +25,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## March 13 2020
+“Invariant Risk Minimization”. Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz.
+**Moderator: Mohammad**
+
 ## March 6 2020
 “A Programmable Approach to Model Compression”. Vinu Joseph, Saurav Muralidharan, Animesh Garg, Michael Garland, Ganesh Gopalakrishnan.
 **Moderator: Shahriar**

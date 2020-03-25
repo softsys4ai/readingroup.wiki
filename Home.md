@@ -26,12 +26,12 @@ Subscribe for announcements:
 # Agenda
 
 ## March 27 2020
-"The Three Pillars of Machine Programming". Justin Gottschlich, Armando Solar-Lezama, Nesime Tatbul, et al.
-**Moderator: Pooyan**
-
-## March 20 2020
 “Invariant Risk Minimization”. Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz. (Continue)
 **Moderator: Mohammad**
+
+## March 20 2020
+"The Three Pillars of Machine Programming". Justin Gottschlich, Armando Solar-Lezama, Nesime Tatbul, et al.
+**Moderator: Pooyan**
 
 ## March 13 2020
 “Invariant Risk Minimization”. Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz.

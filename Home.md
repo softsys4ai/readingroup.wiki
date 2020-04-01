@@ -25,6 +25,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## April 3 2020
+“Fundamental Tradeoffs between Invariance and Sensitivity to Adversarial Perturbations”. Florian Tramèr, Jens Behrmann, Nicholas Carlini, Nicolas Papernot, Jörn-Henrik Jacobsen.
+**Moderator: Ying**
+
 ## March 27 2020
 “Invariant Risk Minimization”. Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz. (Continue)
 **Moderator: Mohammad**

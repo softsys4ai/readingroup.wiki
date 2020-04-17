@@ -25,6 +25,14 @@ Subscribe for announcements:
 
 # Agenda
 
+## April 17 2020
+[Continual] “On Learning Invariant Representations for Domain Adaptation”. Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon.
+**Moderator: Jianhai**
+
+## April 10 2020
+“On Learning Invariant Representations for Domain Adaptation”. Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon.
+**Moderator: Jianhai**
+
 ## April 3 2020
 “Fundamental Tradeoffs between Invariance and Sensitivity to Adversarial Perturbations”. Florian Tramèr, Jens Behrmann, Nicholas Carlini, Nicolas Papernot, Jörn-Henrik Jacobsen.
 **Moderator: Ying**

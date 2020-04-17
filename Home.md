@@ -24,6 +24,8 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+Chaper 16 of Deep Learning Book: Structured Probabilistic Modelsfor Deep Learning.
+**Moderator: Mohammad**
 
 ## April 17 2020
 [Continual] “On Learning Invariant Representations for Domain Adaptation”. Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon.

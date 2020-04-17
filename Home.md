@@ -24,6 +24,8 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+
+## April 24 2020
 Chaper 16 of Deep Learning Book: Structured Probabilistic Modelsfor Deep Learning.
 **Moderator: Mohammad**
 

@@ -24,9 +24,14 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+
+## May 15 2020
+"Counterfactuals and Their Applications" - the chapter 4 of the book, “Causal Inference in Statistics: A Primer” (Judea Pearl, Madelyn Glymour and Nicholas Jewel).
+**Moderator: Mohammad**
+
 ## May 8 2020
 “Successor Features for Transfer in Reinforcement Learning” André Barreto, Will Dabney, Rémi Munos, Jonathan J. Hunt, Tom Schaul, Hado van Hasselt, David Silver.
-**Pooyan**
+**Moderator: Pooyan**
 
 ## May 1 2020
 Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 16.3 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.

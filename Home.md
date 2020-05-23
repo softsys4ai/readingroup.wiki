@@ -15,7 +15,7 @@ The goals of the reading group are:
 
 The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-**Time and location: Monday 11:00 am in CSE Department, RM 2265.**
+**Time and location: Friday 11:00 am in CSE Department, RM 2265. (We are now e-meeting via Zoom)** 
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
 * Contact person: Jianhai Su (suj@email.sc.edu)

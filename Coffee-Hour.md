@@ -10,21 +10,30 @@ Subscribe for announcements:
 
 ## May 27 2020
 Experience of attending S&P 2020.
+
 S&P 2020 Youtube link: https://www.youtube.com/channel/UC6pXMS7qre9GZW7A7FVM90Q/featured
+
 **Moderator: Ying**
 
 ## May 20 2020
 The theoretical analysis of FlexiBO.
+
 FlexiBO: Cost-Aware Multi-Objective Optimization of Deep Neural Networks
+
 URL: https://arxiv.org/abs/2001.06588
+
 **Moderator: Shahriar**
 
 ## May 14 2020
 DeepURL: Deep Pose Estimation Framework for Underwater Relative Localization
+
 URL: https://arxiv.org/abs/2003.05523
+
 **Moderator: Bharat**
 
 ## May 7 2020
 Fuzzing: Hack, Art, and Science.
+
 URL: https://cacm.acm.org/magazines/2020/2/242350-fuzzing/fulltext
+
 **Moderator: Pooyan** 

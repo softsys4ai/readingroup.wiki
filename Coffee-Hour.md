@@ -1,4 +1,4 @@
-* Time and location: Wednesday 11:00 in Zoom
+** Time and location: Wednesday 11:00 in Zoom **
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
 * Contact person: Jianhai Su (suj@email.sc.edu)

@@ -26,12 +26,12 @@ Subscribe for announcements:
 # Agenda
 
 ## May 29 2020
-"Transfer in Deep Reinforcement Learning Using Successor Features and Generalized Policy Improvement."	Andre Barreto, Diana Borsa, John Quan, Tom Schaul, David Silver, Matteo Hessel, Daniel Mankowitz, Augustin Zidek, Remi Munos
+"Transfer in Deep Reinforcement Learning Using Successor Features and Generalized Policy Improvement."	Andre Barreto, Diana Borsa, John Quan, Tom Schaul, David Silver, Matteo Hessel, Daniel Mankowitz, Augustin Zidek, Remi Munos.
 **Moderator: Jianhai**
 
 ## May 22 2020
 “Sympson’s Paradox in Covid-19 Case Fatality Rates: A Mediation Analysis of Age-Related Causal Effects.”
-Julius von Kügelgen, Luigi Gresele, Bernhard Schölkopf
+Julius von Kügelgen, Luigi Gresele, Bernhard Schölkopf.
 **Moderator: Marco**
 
 ## May 15 2020

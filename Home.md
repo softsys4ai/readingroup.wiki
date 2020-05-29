@@ -25,6 +25,10 @@ Subscribe for announcements:
 
 # Agenda
 
+## June 5 2020
+"Domain Adaptation by Using Causal Inference to Predict Invariant Conditional Distributions." Sara Magliacane, Thijs van Ommen, Tom Claassen, Stephan Bongers, Philip Versteeg, Joris M. Mooij.
+**Moderator: Mohammad**
+
 ## May 29 2020
 "Transfer in Deep Reinforcement Learning Using Successor Features and Generalized Policy Improvement."	Andre Barreto, Diana Borsa, John Quan, Tom Schaul, David Silver, Matteo Hessel, Daniel Mankowitz, Augustin Zidek, Remi Munos.
 **Moderator: Jianhai**

@@ -7,6 +7,11 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## June 3 2020
+Program Synthesis Explained
+(https://www.cs.utexas.edu/~bornholt/post/synthesis-explained.html)
+
+**Moderator: Pooyan**
 
 ## May 27 2020
 Experience of attending S&P 2020.

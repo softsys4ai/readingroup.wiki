@@ -29,6 +29,12 @@ Subscribe for announcements:
 
 # Agenda
 
+## June 12 2020
+
+"Shortcut Learning in Deep Neural Networks."
+Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, Felix A. Wichmann.
+
+**Moderator: Ying**
 ## June 5 2020
 "Domain Adaptation by Using Causal Inference to Predict Invariant Conditional Distributions." Sara Magliacane, Thijs van Ommen, Tom Claassen, Stephan Bongers, Philip Versteeg, Joris M. Mooij.
 **Moderator: Mohammad**

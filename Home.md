@@ -29,6 +29,12 @@ Subscribe for announcements:
 
 # Agenda
 
+## June 17 2020
+"Concept Learning in Deep Reinforcement Learning."
+Diego Gomez, Nicanor Quijano, Luis Felipe Giraldo.
+
+**Moderator: Nawras**
+
 ## June 12 2020
 
 "Shortcut Learning in Deep Neural Networks."

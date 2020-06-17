@@ -7,9 +7,17 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## June 17 2020
+How AI Training Scales
+(https://openai.com/blog/science-of-ai)
+
+**Moderator: Jianhai**
+
 ## June 10 2020
 Feature Visualization - How neural networks build up their understanding of images
 (https://distill.pub/2017/feature-visualization/)
+
+**Moderator: Jianhai**
 
 ## June 3 2020
 Program Synthesis Explained

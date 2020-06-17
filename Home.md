@@ -29,7 +29,12 @@ Subscribe for announcements:
 
 # Agenda
 
-## June 17 2020
+## June 26 2020
+"Scalable Neural Bootstrapper". Minsuk Shin, Hyungjoo Cho, Sungbin Lim.
+
+**Moderator: Minsuk**
+
+## June 19 2020
 "Concept Learning in Deep Reinforcement Learning."
 Diego Gomez, Nicanor Quijano, Luis Felipe Giraldo.
 

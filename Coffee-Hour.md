@@ -7,6 +7,12 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## June 24 2020
+Debug Information Validation for Optimized Code
+(https://helloqirun.github.io/papers/pldi20_yuanbo1.pdf)
+
+**Moderator: Shahriar**
+
 ## June 17 2020
 How AI Training Scales
 (https://openai.com/blog/science-of-ai)

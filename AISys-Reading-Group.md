@@ -31,296 +31,376 @@ Subscribe for announcements:
 # Agenda
 
 ## June 26 2020
-"Scalable Neural Bootstrapper". Minsuk Shin, Hyungjoo Cho, Sungbin Lim.
-
+"Scalable Neural Bootstrapper"\
+Minsuk Shin, Hyungjoo Cho, Sungbin Lim\
 **Moderator: Minsuk**
 
 ## June 19 2020
-"Concept Learning in Deep Reinforcement Learning."
-Diego Gomez, Nicanor Quijano, Luis Felipe Giraldo.
-
+[“Concept Learning in Deep Reinforcement Learning”](https://arxiv.org/pdf/2005.07870.pdf)\
+Diego Gomez, Nicanor Quijano, Luis Felipe Giraldo\
 **Moderator: Nawras**
 
 ## June 12 2020
-
-"Shortcut Learning in Deep Neural Networks."
-Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, Felix A. Wichmann.
-
+["Shortcut Learning in Deep Neural Networks"](https://arxiv.org/pdf/2004.07780.pdf)\
+Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, Felix A. Wichmann\
 **Moderator: Ying**
+
 ## June 5 2020
-"Domain Adaptation by Using Causal Inference to Predict Invariant Conditional Distributions." Sara Magliacane, Thijs van Ommen, Tom Claassen, Stephan Bongers, Philip Versteeg, Joris M. Mooij.
+["Domain Adaptation by Using Causal Inference to Predict Invariant Conditional Distributions"](https://arxiv.org/pdf/1707.06422.pdf)\
+Sara Magliacane, Thijs van Ommen, Tom Claassen, Stephan Bongers, Philip Versteeg, Joris M. Mooij\
 **Moderator: Mohammad**
 
 ## May 29 2020
-"Transfer in Deep Reinforcement Learning Using Successor Features and Generalized Policy Improvement."	Andre Barreto, Diana Borsa, John Quan, Tom Schaul, David Silver, Matteo Hessel, Daniel Mankowitz, Augustin Zidek, Remi Munos.
+["Transfer in Deep Reinforcement Learning Using Successor Features and Generalized Policy Improvement"](https://arxiv.org/pdf/1901.10964.pdf)\
+Andre Barreto, Diana Borsa, John Quan, Tom Schaul, David Silver, Matteo Hessel, Daniel Mankowitz, Augustin Zidek, Remi Munos\
 **Moderator: Jianhai**
 
 ## May 22 2020
-“Sympson’s Paradox in Covid-19 Case Fatality Rates: A Mediation Analysis of Age-Related Causal Effects.”
-Julius von Kügelgen, Luigi Gresele, Bernhard Schölkopf.
+[“Sympson’s Paradox in Covid-19 Case Fatality Rates: A Mediation Analysis of Age-Related Causal Effects”](https://arxiv.org/pdf/2005.07180.pdf)\
+Julius von Kügelgen, Luigi Gresele, Bernhard Schölkopf\
 **Moderator: Marco**
 
 ## May 15 2020
-"Counterfactuals and Their Applications" - the chapter 4 of the book, “Causal Inference in Statistics: A Primer” (Judea Pearl, Madelyn Glymour and Nicholas Jewel).
+["Counterfactuals and Their Applications"](http://bayes.cs.ucla.edu/PRIMER/primer-ch4.pdf) - chapter 4 of the book, “Causal Inference in Statistics: A Primer”\
+Judea Pearl, Madelyn Glymour and Nicholas Jewel\
 **Moderator: Mohammad**
 
 ## May 8 2020
-“Successor Features for Transfer in Reinforcement Learning” André Barreto, Will Dabney, Rémi Munos, Jonathan J. Hunt, Tom Schaul, Hado van Hasselt, David Silver.
+[“Successor Features for Transfer in Reinforcement Learning”](https://arxiv.org/pdf/1606.05312.pdf)\
+André Barreto, Will Dabney, Rémi Munos, Jonathan J. Hunt, Tom Schaul, Hado van Hasselt, David Silver\
 **Moderator: Pooyan**
 
 ## May 1 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 16.3 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 16.3 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Mohammad**
 
 
 ## April 24 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 16.1 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 16.1 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Mohammad**
 
 ## April 17 2020
-[Continual] “On Learning Invariant Representations for Domain Adaptation”. Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon.
+[“On Learning Invariant Representations for Domain Adaptation”](https://arxiv.org/pdf/1901.09453.pdf)(Continue)\
+Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon\
 **Moderator: Jianhai**
 
 ## April 10 2020
-“On Learning Invariant Representations for Domain Adaptation”. Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon.
+[“On Learning Invariant Representations for Domain Adaptation”](https://arxiv.org/pdf/1901.09453.pdf)\
+Han Zhao, Remi Tachet des Combes, Kun Zhang, Geoffrey J. Gordon\
 **Moderator: Jianhai**
 
 ## April 3 2020
-“Fundamental Tradeoffs between Invariance and Sensitivity to Adversarial Perturbations”. Florian Tramèr, Jens Behrmann, Nicholas Carlini, Nicolas Papernot, Jörn-Henrik Jacobsen.
+[“Fundamental Tradeoffs between Invariance and Sensitivity to Adversarial Perturbations”](https://arxiv.org/pdf/2002.04599.pdf)\
+Florian Tramèr, Jens Behrmann, Nicholas Carlini, Nicolas Papernot, Jörn-Henrik Jacobsen\
 **Moderator: Ying**
 
 ## March 27 2020
-“Invariant Risk Minimization”. Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz. (Continue)
-**Moderator: Mohammad**
-
-## March 20 2020
-"The Three Pillars of Machine Programming". Justin Gottschlich, Armando Solar-Lezama, Nesime Tatbul, et al.
+["The Three Pillars of Machine Programming"](https://arxiv.org/pdf/1803.07244.pdf)\
+Justin Gottschlich, Armando Solar-Lezama, Nesime Tatbul, et al\
 **Moderator: Pooyan**
 
+## March 20 2020
+[“Invariant Risk Minimization”](https://arxiv.org/pdf/1907.02893.pdf)(Continue)\
+Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz\
+**Moderator: Mohammad**
+
 ## March 13 2020
-“Invariant Risk Minimization”. Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz.
+[“Invariant Risk Minimization”](https://arxiv.org/pdf/1907.02893.pdf)\
+Martin Arjovsky, L´eon Bottou, Ishaan Gulrajani, David Lopez-Paz\
 **Moderator: Mohammad**
 
 ## March 6 2020
-“A Programmable Approach to Model Compression”. Vinu Joseph, Saurav Muralidharan, Animesh Garg, Michael Garland, Ganesh Gopalakrishnan.
+[“A Programmable Approach to Model Compression”](https://arxiv.org/pdf/1911.02497.pdf)\
+Vinu Joseph, Saurav Muralidharan, Animesh Garg, Michael Garland, Ganesh Gopalakrishnan\
 **Moderator: Shahriar**
 
 ## February 14 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 12, section 1.4 to section 1.6"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 12, section 1.4 to section 1.6"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Jianhai**
 
 ## February 7 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 12, section 1.1 to section 1.3"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 12, section 1.1 to section 1.3"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Bharat**
 
 ## January 31 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 11.5 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 11.5 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Bharat**
 
 ## January 24 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 11 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 11 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Shahriar**
 
 ## January 17 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.10 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 9.10 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Ying**
 
 ## January 10 2020
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.6 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 9.6 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Jianhai**
 
 ## November 22 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 9.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Shahriar**
 
 ## November 22 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Chapter 9 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Chapter 9 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Bharat**
 
 ## November 8 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.7 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Section 8.7 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Shahriar**
 
 ## November 1 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.6 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Section 8.6 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Jianhai**
 
 ## Oct 11 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Section 8.4 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Shahriar**
 
 
 ## Oct 4 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 8.3 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Section 8.3 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Ahmed**
 
 
 ## Aug 19 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 7.9 onwards"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Section 7.9 onwards"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Chris**
 
 ## Aug 12 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: Section 7.6 onwards (Semi-supervised, multi-task learning, early stopping)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: Section 7.6 onwards (Semi-supervised, multi-task learning, early stopping)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Dr. Jamshidi**
 
 ## Aug 5 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 7.2 - 7.5"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 7.2 - 7.5"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Shahriar**
 
 ## Jul 29 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 7"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 7"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Ahmed**
 
 ## Jul 22 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Ying**
 
 ## Jul 15 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Ying**
 
 ## Jul 08 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 6"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Ying**
 
 ## Jul 01 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Joshua**
 
 ## Jun 24 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Nawras**
 
 ## Jun 17 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Chrisogonas**
 
 ## Jun 10 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 5 (ML basics)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Chrisogonas**
 
 ## Jun 3 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 3 (Probability and Information Theory)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 3 (Probability and Information Theory)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Shahriar**
 
 ## May 27 2019
-Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. ["Deep Learning: chapter 2 (Linear Algebra)"](https://www.deeplearningbook.org/) MIT press, 2016.
+["Deep Learning: chapter 2 (Linear Algebra)"](https://www.deeplearningbook.org/) MIT press, 2016\
+Goodfellow, Ian, Yoshua Bengio, and Aaron Courville\
 **Moderator: Jianhai**
 
 ## May 20 2019
-Neapolitan, Richard E. ["Learning bayesian networks: chapter 8 (Sections 8.1-8.2)"] 
+["Learning Bayesian networks: chapter 8 (Sections 8.1-8.2)"](http://www.cs.technion.ac.il/~dang/books/Learning%20Bayesian%20Networks(Neapolitan,%20Richard).pdf)\
+Neapolitan, Richard E\
 **Moderator: Marco**
 
 ## May 13 2019
-Borchani, Hanen, Ana M. Martínez, Andrés R. Masegosa, Helge Langseth, Thomas D. Nielsen, Antonio Salmerón, Antonio Fernández, Anders L. Madsen, and Ramón Sáez. ["Modeling concept drift: A probabilistic graphical model based approach."](http://repositorio.ual.es/bitstream/handle/10835/4861/ida_2015.pdf) 
-In International Symposium on Intelligent Data Analysis, pp. 72-83. Springer, Cham, 2015.
+["Modeling concept drift: A probabilistic graphical model based approach"](http://repositorio.ual.es/bitstream/handle/10835/4861/ida_2015.pdf)\
+In International Symposium on Intelligent Data Analysis, pp. 72-83. Springer, Cham, 2015\
+Borchani, Hanen, Ana M. Martínez, Andrés R. Masegosa, Helge Langseth, Thomas D. Nielsen, Antonio Salmerón et al\
 **Moderator: Emad**
 
 ## May 06 2019
-Sen, Rajat, Kirthevasan Kandasamy, and Sanjay Shakkottai. ["Noisy Blackbox Optimization using Multi-fidelity Queries: A Tree Search Approach."](http://proceedings.mlr.press/v89/sen19a/sen19a.pdf) 
-In The 22nd International Conference on Artificial Intelligence and Statistics (AIStats), pp. 2096-2105. 2019.
+["Noisy Blackbox Optimization using Multi-fidelity Queries: A Tree Search Approach"](http://proceedings.mlr.press/v89/sen19a/sen19a.pdf)\
+In The 22nd International Conference on Artificial Intelligence and Statistics (AIStats), pp. 2096-2105. 2019\
+Sen, Rajat, Kirthevasan Kandasamy, and Sanjay Shakkottai\
 **Moderator: Jianhai**
 
 ## Apr 15 2019
-Van Seijen, Harm, Mehdi Fatemi, Joshua Romoff, Romain Laroche, Tavian Barnes, and Jeffrey Tsang. ["Hybrid reward architecture for reinforcement learning."](https://arxiv.org/pdf/1706.04208.pdf) 
-In Advances in Neural Information Processing Systems, pp. 5392-5402. 2017.
+["Hybrid reward architecture for reinforcement learning"](https://arxiv.org/pdf/1706.04208.pdf)\
+In Advances in Neural Information Processing Systems, pp. 5392-5402. 2017\
+Van Seijen, Harm, Mehdi Fatemi, Joshua Romoff, Romain Laroche, Tavian Barnes, and Jeffrey Tsang\
 **Moderator: Yuxiang**
 
 ## Mar 25 2019
-Sciuto, Christian, Kaicheng Yu, Martin Jaggi, Claudiu Musat, and Mathieu Salzmann. ["Evaluating the Search Phase of Neural Architecture Search."](https://arxiv.org/pdf/1902.08142.pdf) 
-arXiv preprint arXiv:1902.08142 (2019).
+["Evaluating the Search Phase of Neural Architecture Search"](https://arxiv.org/pdf/1902.08142.pdf)\
+Sciuto, Christian, Kaicheng Yu, Martin Jaggi, Claudiu Musat, and Mathieu Salzmann\
 **Moderator: Rui**
 
 ## Mar 18 2019
-Kim, Jinhan, Robert Feldt, and Shin Yoo. ["Guiding deep learning system testing using surprise adequacy."](https://arxiv.org/abs/1808.08444) 
-Proceedings of the 41th International Conference on Software Engineering (ICSE), 2019.
+["Guiding deep learning system testing using surprise adequacy"](https://arxiv.org/abs/1808.08444)\
+Proceedings of the 41th International Conference on Software Engineering (ICSE), 2019\
+Kim, Jinhan, Robert Feldt, and Shin Yoo\
 **Moderator: Ying**
 
-
 ## Mar 11 2019
-Pearl, Judea. ["The seven tools of causal inference, with reflections on machine learning."](https://dl.acm.org/citation.cfm?id=3241036) 
-Communications of the ACM 62, no. 3 (2019): 54-60.
+["The seven tools of causal inference, with reflections on machine learning"](https://dl.acm.org/citation.cfm?id=3241036)\
+Communications of the ACM 62, no. 3 (2019): 54-60\
+Pearl, Judea\
 **Moderator: Marco Valtorta**
 
 ## Mar 4 2019
-Baker, Bowen, Otkrist Gupta, Nikhil Naik, and Ramesh Raskar. ["Designing neural network architectures using reinforcement learning."](https://arxiv.org/pdf/1611.02167) 
-International Conference on Learning Representations (ICLR), 2017.
+["Designing neural network architectures using reinforcement learning"](https://arxiv.org/pdf/1611.02167)\
+International Conference on Learning Representations (ICLR), 2017\
+Baker, Bowen, Otkrist Gupta, Nikhil Naik, and Ramesh Raskar\
 **Moderator: Jianhai Su**
 
 ## Feb 25 2019
-Majumdar, Abhinandan, Leonardo Piga, Indrani Paul, Joseph L. Greathouse, Wei Huang, and David H. Albonesi. ["Dynamic gpgpu power management using adaptive model predictive control."](https://www.computermachines.org/joe/publications/pdfs/hpca2017_gpgpu_mpc.pdf) 
-In 2017 IEEE International Symposium on High Performance Computer Architecture (HPCA), pp. 613-624. IEEE, 2017.
+["Dynamic gpgpu power management using adaptive model predictive control"](https://www.computermachines.org/joe/publications/pdfs/hpca2017_gpgpu_mpc.pdf)\
+In 2017 IEEE International Symposium on High Performance Computer Architecture (HPCA), pp. 613-624. IEEE, 2017\
+Majumdar, Abhinandan, Leonardo Piga, Indrani Paul, Joseph L. Greathouse, Wei Huang, and David H. Albonesi\
 **Moderator: Shahriar**
 
 ## Feb 11 2019
-Mammadli, Rahim, Felix Wolf, and Ali Jannesari. ["The Art of Getting Deep Neural Networks in Shape."](https://dl.acm.org/citation.cfm?id=3291053) 
-ACM Transactions on Architecture and Code Optimization (TACO) 15, no. 4 (2019): 62.
+["The Art of Getting Deep Neural Networks in Shape"](https://dl.acm.org/citation.cfm?id=3291053)\
+ACM Transactions on Architecture and Code Optimization (TACO) 15, no. 4 (2019): 62\
+Mammadli, Rahim, Felix Wolf, and Ali Jannesari\
 **Moderator: RUI XIN**
 
 ## Feb 4 2019
-Han, Xue, Tingting Yu, and David Lo. ["PerfLearner: learning from bug reports to understand and generate performance test frames"](https://dl.acm.org/citation.cfm?id=3238204) 
-In Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering, pp. 17-28. ACM, 2018.
+["PerfLearner: learning from bug reports to understand and generate performance test frames"](https://dl.acm.org/citation.cfm?id=3238204)\
+In Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering, pp. 17-28. ACM, 2018\
+Han, Xue, Tingting Yu, and David Lo\
 **Moderator: Yang Ren**
 
 ## Jan 27 2019
-Machalica, Mateusz, Alex Samylkin, Meredith Porth, and Satish Chandra. ["Predictive Test Selection"](https://arxiv.org/pdf/1810.05286.pdf) 
-In ICSE 2019.
+["Predictive Test Selection"](https://arxiv.org/pdf/1810.05286.pdf)\
+Machalica, Mateusz, Alex Samylkin, Meredith Porth, and Satish Chandra\
 **Moderator: Alireza**
 
 ## Jan 21 2019
-Zhao, Yanpeng, Yetian Chen, Kewei Tu, and Jin Tian. ["Curriculum learning of Bayesian network structures"](http://proceedings.mlr.press/v45/Zhao15a.pdf) 
-In Asian Conference on Machine Learning, pp. 269-284. 2016.
+["Curriculum learning of Bayesian network structures"](http://proceedings.mlr.press/v45/Zhao15a.pdf)\
+In Asian Conference on Machine Learning, pp. 269-284. 2016\
+Zhao, Yanpeng, Yetian Chen, Kewei Tu, and Jin Tian\
 **Moderator: Mohammad Ali Javidian**
 
 ## Jan 14 2019
-Ardelean, Dan, Amer Diwan, and Chandra Erdman. ["Performance Analysis of Cloud Applications"](https://www.usenix.org/system/files/conference/nsdi18/nsdi18-ardelean.pdf) 
-In 15th USENIX Symposium on Networked Systems Design and Implementation (NSDI 18). USENIX Association, 2018.
+["Performance Analysis of Cloud Applications"](https://www.usenix.org/system/files/conference/nsdi18/nsdi18-ardelean.pdf)\
+In 15th USENIX Symposium on Networked Systems Design and Implementation (NSDI 18). USENIX Association, 2018\
+Ardelean, Dan, Amer Diwan, and Chandra Erdman\
 **Moderator: Jianhai Su**
 
 ## Jan 7 2019
-Machado, Marlos C., Marc G. Bellemare, Erik Talvitie, Joel Veness, Matthew Hausknecht, and Michael Bowling. ["Revisiting the arcade learning environment: Evaluation protocols and open problems for general agents"](https://arxiv.org/pdf/1709.06009.pdf) 
-Journal of Artificial Intelligence Research 61 (2018): 523-562.
+["Revisiting the arcade learning environment: Evaluation protocols and open problems for general agents"](https://arxiv.org/pdf/1709.06009.pdf)\
+Journal of Artificial Intelligence Research 61 (2018): 523-562\
+Machado, Marlos C., Marc G. Bellemare, Erik Talvitie, Joel Veness, Matthew Hausknecht, and Michael Bowling\
 **Moderator: Yuxiang Sun**
 
 ## Dec 17 2018
-
-Liam Li, Kevin Jamieson, Afshin Rostamizadeh, Ekaterina Gonina, Moritz Hardt, Benjamin Recht, and Ameet Talwalkar. ["Massively Parallel Hyperparameter Tuning"](https://arxiv.org/pdf/1810.05934.pdf) 
+["Massively Parallel Hyperparameter Tuning"](https://arxiv.org/pdf/1810.05934.pdf)\
+Liam Li, Kevin Jamieson, Afshin Rostamizadeh, Ekaterina Gonina, Moritz Hardt, Benjamin Recht, and Ameet Talwalkar\
 **Moderator: Shahriar**
 
 ## Dec 3 2018
-
-Pearl, Judea, and Elias Bareinboim. ["Transportability of causal and statistical relations: A formal approach."](http://ftp.cs.ucla.edu/pub/stat_ser/r372-a.pdf) In Proceedings of the 25th AAAI Conference on Artificial Intelligence, 2011. **Moderator: Mohammad Ali Javidian**
+["Transportability of causal and statistical relations: A formal approach"](http://ftp.cs.ucla.edu/pub/stat_ser/r372-a.pdf)\
+In Proceedings of the 25th AAAI Conference on Artificial Intelligence, 2011\
+Pearl, Judea, and Elias Bareinboim\
+**Moderator: Mohammad Ali Javidian**
 
 ## Nov 26 2018
-Adnan Darwiche. 2018. [Human-level intelligence or animal-like abilities?](http://reasoning.cs.ucla.edu/fetch.php?id=174&type=pdf). Commun. ACM 61, 10 (September 2018), 56-67. **Moderator: Marco Valtorta**
+[Human-level intelligence or animal-like abilities?](http://reasoning.cs.ucla.edu/fetch.php?id=174&type=pdf)\ Commun. ACM 61, 10 (September 2018), 56-67\
+Adnan Darwiche\
+**Moderator: Marco Valtorta**
 
 ## Nov 19 2018
-Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, Achmad Imam Kistijantoro. ["Understanding and Auto-Adjusting Performance-Sensitive Configurations."](https://people.cs.uchicago.edu/~hankhoffmann/autoconf.pdf) **Moderator: YANG REN**
+["Understanding and Auto-Adjusting Performance-Sensitive Configurations"](https://people.cs.uchicago.edu/~hankhoffmann/autoconf.pdf)\
+Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, Achmad Imam Kistijantoro\
+**Moderator: YANG REN**
 
 ## Nov 12 2018
-Venkataraman, Shivaram, Zongheng Yang, Michael J. Franklin, Benjamin Recht, and Ion Stoica. ["Ernest: Efficient Performance Prediction for Large-Scale Advanced Analytics."](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-venkataraman.pdf) In NSDI, pp. 363-378. 2016. **Moderator: Edward Tsien**
+["Ernest: Efficient Performance Prediction for Large-Scale Advanced Analytics"](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-venkataraman.pdf)\
+In NSDI, pp. 363-378. 2016\
+Venkataraman, Shivaram, Zongheng Yang, Michael J. Franklin, Benjamin Recht, and Ion Stoica\
+**Moderator: Edward Tsien**
 
 ## Nov 5 2018
-Negrinho, Renato, and Geoff Gordon. ["Deeparchitect: Automatically designing and training deep architectures."](https://arxiv.org/pdf/1704.08792.pdf) arXiv preprint arXiv:1704.08792, 2017. **Moderator: Rui Xin**
+["Deeparchitect: Automatically designing and training deep architectures"](https://arxiv.org/pdf/1704.08792.pdf)\
+Negrinho, Renato, and Geoff Gordon\
+**Moderator: Rui Xin**
 
 ## October 29 2018
-Pei, Kexin, Yinzhi Cao, Junfeng Yang, and Suman Jana. ["Deepxplore: Automated whitebox testing of deep learning systems."](https://arxiv.org/pdf/1705.06640.pdf) In Proceedings of the 26th Symposium on Operating Systems Principles (SOSP), pp. 1-18. ACM, 2017. **Moderator: Hussein Almulla**
+["Deepxplore: Automated whitebox testing of deep learning systems"](https://arxiv.org/pdf/1705.06640.pdf)\
+In Proceedings of the 26th Symposium on Operating Systems Principles (SOSP), pp. 1-18. ACM, 2017\
+Pei, Kexin, Yinzhi Cao, Junfeng Yang, and Suman Jana\
+**Moderator: Hussein Almulla**
 
 ## October 22 2018
-Hangl, Simon, Sebastian Stabinger, and Justus Piater. ["Autonomous skill-centric testing using deep learning."](https://arxiv.org/pdf/1703.00835.pdf) In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 95-102. IEEE, 2017. **Moderator: Jason O'Kane**
+["Autonomous skill-centric testing using deep learning"](https://arxiv.org/pdf/1703.00835.pdf)\
+In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 95-102. IEEE, 2017\
+Hangl, Simon, Sebastian Stabinger, and Justus Piater\
+**Moderator: Jason O'Kane**
 
 ## October 15 2018
-Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Alex Graves et al. ["Human-level control through deep reinforcement learning."](https://www.nature.com/articles/nature14236.pdf
-) Nature 518, no. 7540 (2015): 529. **Moderator: Yuxiang Sun**
+["Human-level control through deep reinforcement learning"](https://www.nature.com/articles/nature14236.pdf
+)\
+Nature 518, no. 7540 (2015): 529\
+Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Alex Graves et al\
+**Moderator: Yuxiang Sun**
 
 ## October 8 2018
-Blasi, Arianna, Alberto Goffi, Konstantin Kuznetsov, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè, and Sergio Delgado Castellanos. ["Translating code comments to procedure specifications"](https://homes.cs.washington.edu/~mernst/pubs/comments-specs-issta2018.pdf) In Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis, pp. 242-253. ACM, 2018. **Moderator: Gregory Gay**
+["Translating code comments to procedure specifications"](https://homes.cs.washington.edu/~mernst/pubs/comments-specs-issta2018.pdf)\
+In Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis, pp. 242-253. ACM, 2018\
+Blasi, Arianna, Alberto Goffi, Konstantin Kuznetsov, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè, and Sergio Delgado Castellanos\
+**Moderator: Gregory Gay**
 
 ## October 1 2018
-Brown, David Bingham, Michael Vaughn, Ben Liblit, and Thomas Reps. ["The care and feeding of wild-caught mutants."](http://pages.cs.wisc.edu/~liblit/fse-2017/fse-2017.pdf) In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 511-522. ACM, 2017. **Moderator: Alireza Salahirad**
+["The care and feeding of wild-caught mutants"](http://pages.cs.wisc.edu/~liblit/fse-2017/fse-2017.pdf)\
+In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 511-522. ACM, 2017\
+Brown, David Bingham, Michael Vaughn, Ben Liblit, and Thomas Reps\
+**Moderator: Alireza Salahirad**
 
 ## September 24 2018
-Mishra, Nikita, Connor Imes, John D. Lafferty, and Henry Hoffmann. ["CALOREE: learning control for predictable latency and low energy."](https://people.cs.uchicago.edu/~hankhoffmann/caloree.pdf) In Proceedings of the Twenty-Third International Conference on Architectural Support for Programming Languages and Operating Systems, pp. 184-198. ACM, 2018. **Moderator: Shahriar**
+["CALOREE: learning control for predictable latency and low energy"](https://people.cs.uchicago.edu/~hankhoffmann/caloree.pdf)\
+In Proceedings of the Twenty-Third International Conference on Architectural Support for Programming Languages and Operating Systems, pp. 184-198. ACM, 2018\
+Mishra, Nikita, Connor Imes, John D. Lafferty, and Henry Hoffmann\
+**Moderator: Shahriar**
 
 ## September 10 2018
-Gunawi, Haryadi S., Mingzhe Hao, Tanakorn Leesatapornwongsa, Tiratat Patana-anake, Thanh Do, Jeffry Adityatama, Kurnia J. Eliazar et al. ["What bugs live in the cloud? a study of 3000+ issues in cloud systems."](http://ucare.cs.uchicago.edu/pdf/socc14-cbs.pdf) In Proceedings of the ACM Symposium on Cloud Computing, pp. 1-14. ACM, 2014. **Moderator: Yang**
+["What bugs live in the cloud? a study of 3000+ issues in cloud systems"](http://ucare.cs.uchicago.edu/pdf/socc14-cbs.pdf)\
+In Proceedings of the ACM Symposium on Cloud Computing, pp. 1-14. ACM, 2014\
+Gunawi, Haryadi S., Mingzhe Hao, Tanakorn Leesatapornwongsa, Tiratat Patana-anake, Thanh Do, Jeffry Adityatama et al\
+**Moderator: Yang**

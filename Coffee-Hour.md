@@ -7,6 +7,13 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## July 1 2020
+
+**Moderator: Marco**
+
+Functional Pearl: A Program to Solve Sudoku (https://www.cs.tufts.edu/~nr/cs257/archive/richard-bird/sudoku.pdf)
+Pearls of Functional Algorithm Design (http://dai.fmph.uniba.sk/courses/FPRO/bird_pearls.pdf)
+
 ## June 24 2020
 Debug Information Validation for Optimized Code
 (https://helloqirun.github.io/papers/pldi20_yuanbo1.pdf)

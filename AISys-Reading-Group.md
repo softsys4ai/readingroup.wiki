@@ -30,6 +30,12 @@ Subscribe for announcements:
 
 # Agenda
 
+## July 03 2020
+["Taskonomy: Disentangling Task Transfer Learning"](http://openaccess.thecvf.com/content_cvpr_2018/papers/Zamir_Taskonomy_Disentangling_Task_CVPR_2018_paper.pdf)\
+Amir Zamir, Alexander Sax, William Shen, Leonidas Guibas, Jitendra Malik, Silvio Savarese\
+Project Page: http://taskonomy.stanford.edu/ \
+** Moderator: Bharat**
+
 ## June 26 2020
 "Scalable Neural Bootstrapper"\
 Minsuk Shin, Hyungjoo Cho, Sungbin Lim\

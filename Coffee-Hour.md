@@ -7,6 +7,12 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+
+## July 8 2020
+Search on the Replay Buffer (https://papers.nips.cc/paper/9660-search-on-the-replay-buffer-bridging-planning-and-reinforcement-learning.pdf)
+
+**Moderator: Forest**
+
 ## July 1 2020
 
 **Moderator: Marco**

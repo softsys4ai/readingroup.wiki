@@ -30,6 +30,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## July 10 2020
+["Human-level concept learning through probabilistic program induction"](http://web.mit.edu/cocosci/Papers/Science-2015-Lake-1332-8.pdf)\
+Brenden M. Lake, Ruslan Salakhutdinov, Joshua B. Tenenbaum\
+** Moderator: Jianhai**
+
 ## July 03 2020
 ["Taskonomy: Disentangling Task Transfer Learning"](http://openaccess.thecvf.com/content_cvpr_2018/papers/Zamir_Taskonomy_Disentangling_Task_CVPR_2018_paper.pdf)\
 Amir Zamir, Alexander Sax, William Shen, Leonidas Guibas, Jitendra Malik, Silvio Savarese\

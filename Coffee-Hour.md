@@ -7,32 +7,29 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
-**Moderator: Forest**
+
 
 ## July 8 2020
-Search on the Replay Buffer (https://papers.nips.cc/paper/9660-search-on-the-replay-buffer-bridging-planning-and-reinforcement-learning.pdf)
+Search on the Replay Buffer: Bridging Planning and Reinforcement Learning (https://arxiv.org/pdf/1906.05253.pdf) \
+**Moderator: Forest**
 
 ## July 1 2020
-
+Functional Pearl: A Program to Solve Sudoku (https://www.cs.tufts.edu/~nr/cs257/archive/richard-bird/sudoku.pdf) \
+Pearls of Functional Algorithm Design (http://dai.fmph.uniba.sk/courses/FPRO/bird_pearls.pdf) \
 **Moderator: Marco**
 
-Functional Pearl: A Program to Solve Sudoku (https://www.cs.tufts.edu/~nr/cs257/archive/richard-bird/sudoku.pdf)
-Pearls of Functional Algorithm Design (http://dai.fmph.uniba.sk/courses/FPRO/bird_pearls.pdf)
-
 ## June 24 2020
-Debug Information Validation for Optimized Code
-(https://helloqirun.github.io/papers/pldi20_yuanbo1.pdf)
-
+Debug Information Validation for Optimized Code \
+(https://helloqirun.github.io/papers/pldi20_yuanbo1.pdf) \
 **Moderator: Shahriar**
 
 ## June 17 2020
-How AI Training Scales
-(https://openai.com/blog/science-of-ai)
-
+How AI Training Scales \
+(https://openai.com/blog/science-of-ai) \
 **Moderator: Jianhai**
 
 ## June 10 2020
-Feature Visualization - How neural networks build up their understanding of images
+Feature Visualization - How neural networks build up their understanding of images\
 (https://distill.pub/2017/feature-visualization/)
 
 **Moderator: Jianhai**

@@ -30,6 +30,26 @@ Subscribe for announcements:
 
 # Agenda
 
+## August 7 2020
+["Neural Ensemble Search for Performant and Calibrated Predictions"](https://arxiv.org/abs/2006.08573) \
+Sheheryar Zaidi, Arber Zela, Thomas Elsken, Chris Holmes, Frank Hutter, Yee Whye Teh. \
+** Moderator: Ying **
+
+## July 31 2020
+["A shallow convolutional neural network predicts prognosis of lung cancer patients in multi-institutional computed tomography image datasets"](https://www.nature.com/articles/s42256-020-0173-6) \
+Pritam Mukherjee, Mu Zhou, Edward Lee, Anne Schicht, Yoganand Balagurunathan, Sandy Napel, Robert Gillies, Simon Wong, Alexander Thieme, Ann Leung, Olivier Gevaert. \
+** Moderator: MAHMUDUL **
+
+## July 24 2020
+["Spatially Transformed Adversarial Examples"](https://arxiv.org/abs/1801.02612) \
+Chaowei Xiao, Jun-Yan Zhu, Bo Li, Warren He, Mingyan Liu, Dawn Song. \
+** Moderator: Fatemeh **
+
+## July 17 2020
+["A DEEP LEARNING APPROACH FOR CANCER DETECTION AND RELEVANT GENE IDENTIFICATION"](https://www.worldscientific.com/doi/pdf/10.1142/9789813207813_0022) \
+PADIDEH DANAEE, REZA GHAEIN. \
+** Moderator: MAHMUDUL **
+
 ## July 10 2020
 ["Human-level concept learning through probabilistic program induction"](http://web.mit.edu/cocosci/Papers/Science-2015-Lake-1332-8.pdf)\
 Brenden M. Lake, Ruslan Salakhutdinov, Joshua B. Tenenbaum\

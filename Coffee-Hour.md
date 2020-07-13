@@ -8,64 +8,58 @@ Subscribe for announcements:
 
 # Agenda
 
+## July 15 2020
+[State Abstractions for Lifelong Reinforcement Learning](http://proceedings.mlr.press/v80/abel18a/abel18a.pdf) \
+David Abel, Dilip Arumugam,  Lucas Lehnert, Michael L. Littman. \
+**Moderator: Jianhai**
 
 ## July 8 2020
-Search on the Replay Buffer: Bridging Planning and Reinforcement Learning (https://arxiv.org/pdf/1906.05253.pdf) \
+[Search on the Replay Buffer: Bridging Planning and Reinforcement Learning](https://arxiv.org/pdf/1906.05253.pdf) \
+Benjamin Eysenbach, Ruslan Salakhutdinov, Sergey Levine. \
 **Moderator: Forest**
 
 ## July 1 2020
-Functional Pearl: A Program to Solve Sudoku (https://www.cs.tufts.edu/~nr/cs257/archive/richard-bird/sudoku.pdf) \
-Pearls of Functional Algorithm Design (http://dai.fmph.uniba.sk/courses/FPRO/bird_pearls.pdf) \
+[Functional Pearl: A Program to Solve Sudoku](https://www.cs.tufts.edu/~nr/cs257/archive/richard-bird/sudoku.pdf) \
+[Pearls of Functional Algorithm Design](http://dai.fmph.uniba.sk/courses/FPRO/bird_pearls.pdf) \
+Richard Bird. \
 **Moderator: Marco**
 
 ## June 24 2020
-Debug Information Validation for Optimized Code \
-(https://helloqirun.github.io/papers/pldi20_yuanbo1.pdf) \
+[Debug Information Validation for Optimized Code](https://helloqirun.github.io/papers/pldi20_yuanbo1.pdf) \
+Yuanbo Li, Shuo Ding, Qirun Zhang, Davide Italiano. \
 **Moderator: Shahriar**
 
 ## June 17 2020
-How AI Training Scales \
-(https://openai.com/blog/science-of-ai) \
+[How AI Training Scales](https://openai.com/blog/science-of-ai) \
+Sam McCandlish, Jared Kaplan, Dario Amodei. \
 **Moderator: Jianhai**
 
 ## June 10 2020
-Feature Visualization - How neural networks build up their understanding of images\
-(https://distill.pub/2017/feature-visualization/)
-
+[Feature Visualization - How neural networks build up their understanding of images](https://distill.pub/2017/feature-visualization/) \
+Chris Olah, Alexander Mordvintsev, Ludwig Schubert. \
 **Moderator: Jianhai**
 
 ## June 3 2020
-Program Synthesis Explained
-(https://www.cs.utexas.edu/~bornholt/post/synthesis-explained.html)
-
+[Program Synthesis Explained](https://www.cs.utexas.edu/~bornholt/post/synthesis-explained.html) \
+James Bornholt. \
 **Moderator: Pooyan**
 
 ## May 27 2020
-Experience of attending S&P 2020.
-
-S&P 2020 Youtube link: https://www.youtube.com/channel/UC6pXMS7qre9GZW7A7FVM90Q/featured
-
+Experience of attending S&P 2020. \
+[S&P 2020 Youtube link](https://www.youtube.com/channel/UC6pXMS7qre9GZW7A7FVM90Q/featured) \
 **Moderator: Ying**
 
 ## May 20 2020
-The theoretical analysis of FlexiBO.
-
-FlexiBO: Cost-Aware Multi-Objective Optimization of Deep Neural Networks
-
-URL: https://arxiv.org/abs/2001.06588
-
+[FlexiBO: Cost-Aware Multi-Objective Optimization of Deep Neural Networks](https://arxiv.org/abs/2001.06588) \
+Md Shahriar Iqbal, Jianhai Su, Lars Kotthoff, Pooyan Jamshidi. \
 **Moderator: Shahriar**
 
 ## May 14 2020
-DeepURL: Deep Pose Estimation Framework for Underwater Relative Localization
-
-URL: https://arxiv.org/abs/2003.05523
-
+[DeepURL: Deep Pose Estimation Framework for Underwater Relative Localization](https://arxiv.org/abs/2003.05523) \
+Bharat Joshi, Md Modasshir, Travis Manderson, Hunter Damron, Marios Xanthidis, Alberto Quattrini Li, Ioannis Rekleitis, Gregory Dudek. \
 **Moderator: Bharat**
 
 ## May 7 2020
-Fuzzing: Hack, Art, and Science.
-
-URL: https://cacm.acm.org/magazines/2020/2/242350-fuzzing/fulltext
-
+[Fuzzing: Hack, Art, and Science](https://cacm.acm.org/magazines/2020/2/242350-fuzzing/fulltext) \
+Patrice Godefroid. \
 **Moderator: Pooyan** 

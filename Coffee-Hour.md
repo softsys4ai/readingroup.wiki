@@ -8,6 +8,19 @@ Subscribe for announcements:
 
 # Agenda
 
+## July 22 2020
+[99% of Worker-Master Communication in Distributed Optimization Is Not Needed.](http://www.auai.org/uai2020/proceedings/404_supp.pdf) \
+Konstantin Mishchenko, Filip Hanzely, Peter Richtarik. \
+**Moderator: Marco**
+
+[Bayesian Online Prediction of Change Points.](https://arxiv.org/pdf/1902.04524.pdf) \
+Diego Agudelo-España, Sebastian Gomez-Gonzalez, Stefan Bauer, Bernhard Schölkopf, Jan Peters. \
+**Moderator: Pooyan**
+
+[Identification and Estimation of Causal Effects Defined by Shift Interventions.](http://www.auai.org/uai2020/proceedings/388_supp.pdf) \
+Numair Sani, Jaron Lee, Ilya Shpitser. \
+**Moderator: Mohammad**
+
 ## July 15 2020
 [State Abstractions for Lifelong Reinforcement Learning](http://proceedings.mlr.press/v80/abel18a/abel18a.pdf) \
 David Abel, Dilip Arumugam,  Lucas Lehnert, Michael L. Littman. \

@@ -30,9 +30,14 @@ Subscribe for announcements:
 
 # Agenda
 
+## August 14 2020
+["DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning"](https://arxiv.org/pdf/2006.08381.pdf) \
+Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias Sable-Meyer, Luc Cary, Lucas Morales, Luke Hewitt, Armando Solar-Lezama, Joshua B. Tenenbaum. \
+** Moderator: Pooyan **
+
 ## August 7 2020
-["Neural Ensemble Search for Performant and Calibrated Predictions"](https://arxiv.org/abs/2006.08573) \
-Sheheryar Zaidi, Arber Zela, Thomas Elsken, Chris Holmes, Frank Hutter, Yee Whye Teh. \
+["Improving Adversarial Robustness via Promoting Ensemble Diversity"](http://proceedings.mlr.press/v97/pang19a/pang19a.pdf) \
+Tianyu Pang, Kun Xu, Chao Du, Ning Chen, Jun Zhu. \
 ** Moderator: Ying **
 
 ## July 31 2020

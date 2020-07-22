@@ -7,6 +7,13 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## Aug 5 2020
+[Curiosity-driven Exploration by Self-supervised Prediction](https://arxiv.org/pdf/1705.05363.pdf) \
+Deepak Pathak, Pulkit Agrawal, Alexei A. Efros, Trevor Darrell. \
+**Moderator: MAHMUDUL**
+
+## July 29 2020
+TBD
 
 ## July 22 2020
 [99% of Worker-Master Communication in Distributed Optimization Is Not Needed.](http://www.auai.org/uai2020/proceedings/404_supp.pdf) \

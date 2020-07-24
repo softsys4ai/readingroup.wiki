@@ -41,9 +41,9 @@ Tianyu Pang, Kun Xu, Chao Du, Ning Chen, Jun Zhu. \
 ** Moderator: Ying **
 
 ## July 31 2020
-["A shallow convolutional neural network predicts prognosis of lung cancer patients in multi-institutional computed tomography image datasets"](https://www.nature.com/articles/s42256-020-0173-6) \
-Pritam Mukherjee, Mu Zhou, Edward Lee, Anne Schicht, Yoganand Balagurunathan, Sandy Napel, Robert Gillies, Simon Wong, Alexander Thieme, Ann Leung, Olivier Gevaert. \
-** Moderator: MAHMUDUL **
+["Serverless in the Wild: Characterizing and Optimizing the Serverless Workload at a Large Cloud Provider"](https://www.microsoft.com/en-us/research/uploads/prod/2020/05/serverless-ATC20.pdf) \
+Mohammad Shahrad, Rodrigo Fonseca, Íñigo Goiri, Gohar Chaudhry, Paul Batum, Jason Cooke, Eduardo Laureano, Colby Tresness, Mark Russinovich, and Ricardo Bianchini. \
+** Moderator: Shahriar **
 
 ## July 24 2020
 ["Spatially Transformed Adversarial Examples"](https://arxiv.org/abs/1801.02612) \

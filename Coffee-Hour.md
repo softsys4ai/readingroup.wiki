@@ -13,7 +13,9 @@ Deepak Pathak, Pulkit Agrawal, Alexei A. Efros, Trevor Darrell. \
 **Moderator: MAHMUDUL**
 
 ## July 29 2020
-TBD
+[Causal Discovery with Reinforcement Learning](https://openreview.net/pdf?id=S1g2skStPB) \
+Shengyu Zhu, Ignavier Ng, Zhitang Chen. \
+**Moderator: Jianhai**
 
 ## July 22 2020
 [99% of Worker-Master Communication in Distributed Optimization Is Not Needed.](http://www.auai.org/uai2020/proceedings/404_supp.pdf) \

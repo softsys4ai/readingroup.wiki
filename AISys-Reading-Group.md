@@ -33,38 +33,38 @@ Subscribe for announcements:
 ## August 14 2020
 ["DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning"](https://arxiv.org/pdf/2006.08381.pdf) \
 Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias Sable-Meyer, Luc Cary, Lucas Morales, Luke Hewitt, Armando Solar-Lezama, Joshua B. Tenenbaum. \
-** Moderator: Pooyan **
+**Moderator: Pooyan**
 
 ## August 7 2020
 ["Improving Adversarial Robustness via Promoting Ensemble Diversity"](http://proceedings.mlr.press/v97/pang19a/pang19a.pdf) \
 Tianyu Pang, Kun Xu, Chao Du, Ning Chen, Jun Zhu. \
-** Moderator: Ying **
+**Moderator: Ying**
 
 ## July 31 2020
 ["Serverless in the Wild: Characterizing and Optimizing the Serverless Workload at a Large Cloud Provider"](https://www.microsoft.com/en-us/research/uploads/prod/2020/05/serverless-ATC20.pdf) \
 Mohammad Shahrad, Rodrigo Fonseca, Íñigo Goiri, Gohar Chaudhry, Paul Batum, Jason Cooke, Eduardo Laureano, Colby Tresness, Mark Russinovich, and Ricardo Bianchini. \
-** Moderator: Shahriar **
+**Moderator: Shahriar**
 
 ## July 24 2020
 ["Spatially Transformed Adversarial Examples"](https://arxiv.org/abs/1801.02612) \
 Chaowei Xiao, Jun-Yan Zhu, Bo Li, Warren He, Mingyan Liu, Dawn Song. \
-** Moderator: Fatemeh **
+**Moderator: Fatemeh**
 
 ## July 17 2020
 ["A DEEP LEARNING APPROACH FOR CANCER DETECTION AND RELEVANT GENE IDENTIFICATION"](https://www.worldscientific.com/doi/pdf/10.1142/9789813207813_0022) \
 PADIDEH DANAEE, REZA GHAEIN. \
-** Moderator: MAHMUDUL **
+**Moderator: MAHMUDUL**
 
 ## July 10 2020
 ["Human-level concept learning through probabilistic program induction"](http://web.mit.edu/cocosci/Papers/Science-2015-Lake-1332-8.pdf)\
 Brenden M. Lake, Ruslan Salakhutdinov, Joshua B. Tenenbaum\
-** Moderator: Jianhai**
+**Moderator: Jianhai**
 
 ## July 03 2020
 ["Taskonomy: Disentangling Task Transfer Learning"](http://openaccess.thecvf.com/content_cvpr_2018/papers/Zamir_Taskonomy_Disentangling_Task_CVPR_2018_paper.pdf)\
 Amir Zamir, Alexander Sax, William Shen, Leonidas Guibas, Jitendra Malik, Silvio Savarese\
 Project Page: http://taskonomy.stanford.edu/ \
-** Moderator: Bharat**
+**Moderator: Bharat**
 
 ## June 26 2020
 "Scalable Neural Bootstrapper"\

@@ -13,7 +13,9 @@ Junhyuk Oh, Matteo Hessel, Wojciech M. Czarnecki, Zhongwen Xu, Hado van Hasselt,
 **Moderator: Jianhai**
 
 ## Aug 12 2020
-TBD
+["Retro*: Learning Retrosynthetic Planning with Neural Guided A* Search"](https://arxiv.org/pdf/2006.15820.pdf) \
+Binghong Chen, Chengtao Li, Hanjun Dai, Le Song. \
+**Moderator: Forest**
 
 ## Aug 5 2020
 ["Curiosity-driven Exploration by Self-supervised Prediction"](https://arxiv.org/pdf/1705.05363.pdf) \

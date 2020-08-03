@@ -7,10 +7,15 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
-## Aug 19 2020
+## Aug 26 2020
 ["Discovering Reinforcement Learning Algorithms"](https://arxiv.org/pdf/2007.08794.pdf) \
 Junhyuk Oh, Matteo Hessel, Wojciech M. Czarnecki, Zhongwen Xu, Hado van Hasselt, Satinder Singh, David Silver. \
 **Moderator: Jianhai**
+
+## Aug 19 2020
+["Curiosity-driven Exploration by Self-supervised Prediction"](https://arxiv.org/pdf/1705.05363.pdf) \
+Deepak Pathak, Pulkit Agrawal, Alexei A. Efros, Trevor Darrell. \
+**Moderator: MAHMUDUL**
 
 ## Aug 12 2020
 ["Retro*: Learning Retrosynthetic Planning with Neural Guided A* Search"](https://arxiv.org/pdf/2006.15820.pdf) \
@@ -18,9 +23,9 @@ Binghong Chen, Chengtao Li, Hanjun Dai, Le Song. \
 **Moderator: Forest**
 
 ## Aug 5 2020
-["Curiosity-driven Exploration by Self-supervised Prediction"](https://arxiv.org/pdf/1705.05363.pdf) \
-Deepak Pathak, Pulkit Agrawal, Alexei A. Efros, Trevor Darrell. \
-**Moderator: MAHMUDUL**
+["Pseudo Dyna-Q: A Reinforcement Learning Framework for Interactive Recommendation"](https://tbbaby.github.io/pub/wsdm20.pdf) \
+Lixin Zou, Long Xia, Pan Du, Zhuo Zhang, Ting Bai, Weidong Liu, Jianyun Nie, Dawei Yin. \
+**Moderator: Nawras**
 
 ## July 29 2020
 ["Causal Discovery with Reinforcement Learning"](https://openreview.net/pdf?id=S1g2skStPB) \

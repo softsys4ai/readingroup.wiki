@@ -30,6 +30,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## August 21 2020
+[The Computational Limits of Deep Learning](https://arxiv.org/pdf/2007.05558.pdf) \
+Neil C. Thompson, Kristjan Greenewald, Keeheon Lee, Gabriel F. Manso. \
+**Moderator: Biplav**
+
 ## August 14 2020
 ["DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning"](https://arxiv.org/pdf/2006.08381.pdf) \
 Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias Sable-Meyer, Luc Cary, Lucas Morales, Luke Hewitt, Armando Solar-Lezama, Joshua B. Tenenbaum. \

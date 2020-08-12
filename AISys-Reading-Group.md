@@ -1,4 +1,4 @@
-Welcome to our reading group!
+Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!
 
 This reading group was inspired by the [SE reading group](https://github.com/cmuvariability/PaperReadingGroup/wiki) at CMU led by Christian Kaestner and Gabriel Ferreira and [ML reading group](http://wp.doc.ic.ac.uk/sml/machine-learning-reading-group/) at Imperial, and we just want to replicate a similar experience at USC. 
 

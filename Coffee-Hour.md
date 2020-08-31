@@ -7,6 +7,16 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## Sept 9 2020
+["Towards Interpretable Reinforcement Learning Using Attention Augmented Agents"](https://papers.nips.cc/paper/9400-towards-interpretable-reinforcement-learning-using-attention-augmented-agents.pdf) \
+Alex Mott, Daniel Zoran, Mike Chrzanowski, Daan Wierstra, Danilo J. Rezende. \
+**Moderator: Jianhai**
+
+## Sept 2 2020
+["Cost-Aware Bayesian Optimization via Information Directed Sampling"](https://realworldml.github.io/files/cr/29_Cost_Aware_BO_ICML_2020_Workshop.pdf) \
+Biswajit Paria, Willie Neiswanger, Ramina Ghods, Jeff Schneider and Barnab´as P´oczos. \
+**Moderator: Shahriar**
+
 ## Aug 26 2020
 ["Curiosity-driven Exploration by Self-supervised Prediction"](https://arxiv.org/pdf/1705.05363.pdf) \
 Deepak Pathak, Pulkit Agrawal, Alexei A. Efros, Trevor Darrell. \

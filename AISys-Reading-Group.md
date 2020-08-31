@@ -30,6 +30,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## September 11 2020
+["DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning"](https://arxiv.org/pdf/2006.08381.pdf) (part 3) \
+Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias Sable-Meyer, Luc Cary, Lucas Morales, Luke Hewitt, Armando Solar-Lezama, Joshua B. Tenenbaum. \
+**Moderator: Pooyan**
+
 ## September 4 2020
 ["Perspective Plane Program Induction from a Single Image"](http://p3i.csail.mit.edu/data/paper/2020CVPR-P3I.pdf) \
 Yikai Li, Jiayuan Mao, Xiuming Zhang, William T. Freeman, Joshua B. Tenenbaum, Jiajun Wu. \

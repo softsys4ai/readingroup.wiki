@@ -7,6 +7,12 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## Sept 16 2020
+["Hindsight Experience Replay"](https://https://papers.nips.cc/paper/7090-hindsight-experience-replay.pdf) \
+Marcin Andrychowicz, Filip Wolski, Alex Ray, Jonas Schneider, Rachel Fong,
+Peter Welinder, Bob McGrew, Josh Tobin, Pieter Abbeel†, Wojciech Zaremba. \
+**Moderator: Forest**
+
 ## Sept 9 2020
 ["Towards Interpretable Reinforcement Learning Using Attention Augmented Agents"](https://papers.nips.cc/paper/9400-towards-interpretable-reinforcement-learning-using-attention-augmented-agents.pdf) \
 Alex Mott, Daniel Zoran, Mike Chrzanowski, Daan Wierstra, Danilo J. Rezende. \

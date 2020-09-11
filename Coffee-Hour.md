@@ -8,7 +8,7 @@ Subscribe for announcements:
 
 # Agenda
 ## Sept 16 2020
-["Hindsight Experience Replay"](https://https://papers.nips.cc/paper/7090-hindsight-experience-replay.pdf) \
+["Hindsight Experience Replay"](https://papers.nips.cc/paper/7090-hindsight-experience-replay.pdf) \
 Marcin Andrychowicz, Filip Wolski, Alex Ray, Jonas Schneider, Rachel Fong,
 Peter Welinder, Bob McGrew, Josh Tobin, Pieter Abbeel†, Wojciech Zaremba. \
 **Moderator: Forest**

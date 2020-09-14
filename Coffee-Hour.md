@@ -8,7 +8,7 @@ Subscribe for announcements:
 
 # Agenda
 ## Oct. 14, 2020
-TBD
+TBD \
 **Moderator: Jianhai**
 
 ## Sept. 23, 2020 -- Oct. 7, 2020

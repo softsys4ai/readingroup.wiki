@@ -29,6 +29,10 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## September 25, 2020
+TBD \
+**Moderator: Ying** 
+
 ## September 18 2020
 ["DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning"](https://arxiv.org/pdf/2006.08381.pdf) (part 4) \
 Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias Sable-Meyer, Luc Cary, Lucas Morales, Luke Hewitt, Armando Solar-Lezama, Joshua B. Tenenbaum. \

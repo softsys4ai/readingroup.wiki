@@ -31,6 +31,7 @@ Subscribe for announcements:
 # Agenda
 ## October 30, 2020
 ["Law and Adversarial Machine Learning"](https://arxiv.org/abs/1810.10731) \
+Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 **Moderator: Marilyn** 
 
 ## September 25, 2020

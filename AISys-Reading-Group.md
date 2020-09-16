@@ -29,6 +29,10 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## **October 30**, 2020
+["Law and Adversarial Machine Learning"](https://arxiv.org/abs/1810.10731) \
+**Moderator: Marilyn** 
+
 ## September 25, 2020
 TBD \
 **Moderator: Ying** 

@@ -12,7 +12,7 @@ TBD \
 **Moderator: Jianhai**
 
 ## Sept. 30, 2020 -- Oct. 14, 2020
-["On the Measure of Intelligence"](https://arxiv.org/pdf/1911.01547.pdf) (Continue) \
+["On the Measure of Intelligence"](https://arxiv.org/pdf/1911.01547.pdf) \
 Franc¸ois Chollet. \
 **Moderator: Pooyan**
 

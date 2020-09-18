@@ -11,20 +11,15 @@ Subscribe for announcements:
 TBD \
 **Moderator: Jianhai**
 
-## Oct. 7, 2020 -- Oct. 14, 2020
+## Sept. 30, 2020 -- Oct. 14, 2020
 ["On the Measure of Intelligence"](https://arxiv.org/pdf/1911.01547.pdf) (Continue) \
 Franc¸ois Chollet. \
 **Moderator: Pooyan**
 
-## Sept. 30, 2020
+## Sept. 23, 2020
 ["Top-K Off-Policy Correction for a REINFORCE Recommender System"](https://arxiv.org/pdf/1812.02353.pdf) \
 Minmin Chen, Alex Beutel, Paul Covington, Sagar Jain, Francois Belletti, Ed Chi. \
 **Moderator: Nawras**
-
-## Sept. 23, 2020
-["On the Measure of Intelligence"](https://arxiv.org/pdf/1911.01547.pdf) \
-Franc¸ois Chollet. \
-**Moderator: Pooyan**
 
 ## Sept 16 2020
 ["Hindsight Experience Replay"](https://papers.nips.cc/paper/7090-hindsight-experience-replay.pdf) \

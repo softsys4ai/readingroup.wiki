@@ -34,6 +34,11 @@ Subscribe for announcements:
 Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 **Moderator: Marilyn** 
 
+## October 16, 2020
+["TBD"]() \
+TBD. \
+**Moderator: Shahriar** 
+
 ## October 2, 2020
 ["TBD"]() \
 TBD. \

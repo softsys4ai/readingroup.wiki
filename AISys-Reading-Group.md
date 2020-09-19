@@ -35,7 +35,8 @@ Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 **Moderator: Marilyn** 
 
 ## September 25, 2020
-TBD \
+["Towards Robust Neural Networks via Random Self-ensemble"](https://arxiv.org/pdf/1712.00673.pdf) \
+Xuanqing Liu, Minhao Cheng, Huan Zhang, and Cho-Jui Hsieh \
 **Moderator: Ying** 
 
 ## September 18 2020

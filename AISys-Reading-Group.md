@@ -23,7 +23,7 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 **Time and location: Friday 11:00 am in CSE Department, RM 2265. (We are now e-meeting via Zoom)** 
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* Contact person: Ying Meng (ymeng@email.sc.edu)
+* **Contact person: Ying Meng (ymeng@email.sc.edu)**
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
@@ -36,7 +36,7 @@ Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 
 ## September 25, 2020
 ["Towards Robust Neural Networks via Random Self-ensemble"](https://arxiv.org/pdf/1712.00673.pdf) \
-Xuanqing Liu, Minhao Cheng, Huan Zhang, and Cho-Jui Hsieh \
+Xuanqing Liu, Minhao Cheng, Huan Zhang, and Cho-Jui Hsieh. \
 **Moderator: Ying** 
 
 ## September 18 2020

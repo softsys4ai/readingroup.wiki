@@ -40,8 +40,8 @@ TBD. \
 **Moderator: Shahriar** 
 
 ## October 2, 2020
-["TBD"]() \
-TBD. \
+["Deep Flow-Guided Video Inpainting"](https://openaccess.thecvf.com/content_CVPR_2019/papers/Xu_Deep_Flow-Guided_Video_Inpainting_CVPR_2019_paper.pdf) \
+Rui Xu, Xiaoxiao Li, Bolei Zhou, Chen Change Loy. \
 **Moderator: Shuge** 
 
 ## September 25, 2020

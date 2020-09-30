@@ -39,6 +39,11 @@ Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 TBD. \
 **Moderator: Shahriar** 
 
+## October 9, 2020
+["Symbolic pregression: Discovering Physical Laws from Raw Distorted Video."](https://arxiv.org/pdf/2005.11212v1.pdf) \
+Silviu-Marian Udrescu, Max Tegmark \
+**Moderator: Kimia**
+
 ## October 2, 2020
 ["Deep Flow-Guided Video Inpainting"](https://openaccess.thecvf.com/content_CVPR_2019/papers/Xu_Deep_Flow-Guided_Video_Inpainting_CVPR_2019_paper.pdf) \
 Rui Xu, Xiaoxiao Li, Bolei Zhou, Chen Change Loy. \

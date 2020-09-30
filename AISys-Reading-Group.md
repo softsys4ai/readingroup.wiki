@@ -34,6 +34,11 @@ Subscribe for announcements:
 Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 **Moderator: Marilyn** 
 
+## October 23, 2020
+["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \
+Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
+**Moderator: Shuge**
+
 ## October 16, 2020
 ["TBD"]() \
 TBD. \

@@ -11,6 +11,17 @@ Subscribe for announcements:
 TBD \
 **Moderator: Jianhai**
 
+
+## Oct. 14, 2020
+["On the Measure of Intelligence"  Part II](https://arxiv.org/pdf/1911.01547.pdf) \
+Franc¸ois Chollet. \
+**Moderator: Pooyan**
+
+## Oct. 7, 2020
+["Variational Quantum Circuits for Deep Reinforcement Learning"](https://arxiv.org/pdf/1907.00397.pdf) \
+SAMUEL YEN-CHI CHEN, CHAO-HAN HUCK YANG, JUN QI, PIN-YU CHEN, XIAOLI MA, HSI-SHENG GOAN \
+**Moderator: Rabins**
+
 ## Sept. 30, 2020
 ["On the Measure of Intelligence"](https://arxiv.org/pdf/1911.01547.pdf) \
 Franc¸ois Chollet. \

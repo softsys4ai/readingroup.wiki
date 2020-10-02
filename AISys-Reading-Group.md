@@ -39,7 +39,7 @@ Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
 Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 **Moderator: Marilyn** 
 
-## October 16, 2020
+## October 23, 2020
 ["YOLACT: Real-time Instance Segmentation"](https://arxiv.org/pdf/1904.02689.pdf) \
 Daniel Bolya, Chong Zhou, Fanyi Xiao, Yong Jae Lee. \
 **Moderator: Rabab**

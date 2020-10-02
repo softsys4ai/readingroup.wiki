@@ -29,15 +29,20 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## November 6, 2020
+["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \
+Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
+**Moderator: Shuge**
+
 ## October 30, 2020
 ["Law and Adversarial Machine Learning"](https://arxiv.org/abs/1810.10731) \
 Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \
 **Moderator: Marilyn** 
 
-## October 23, 2020
-["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \
-Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
-**Moderator: Shuge**
+## October 16, 2020
+["YOLACT: Real-time Instance Segmentation"](https://arxiv.org/pdf/1904.02689.pdf) \
+Daniel Bolya, Chong Zhou, Fanyi Xiao, Yong Jae Lee. \
+**Moderator: Rabab**
 
 ## October 16, 2020
 ["TBD"]() \

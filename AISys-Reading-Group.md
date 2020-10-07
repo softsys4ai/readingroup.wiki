@@ -34,6 +34,11 @@ Subscribe for announcements:
 Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
 **Moderator: Shuge**
 
+## November 17, 2020
+["TBD"]() \
+ \
+**Moderator: Roy**
+
 ## October 30, 2020
 ["Law and Adversarial Machine Learning"](https://arxiv.org/abs/1810.10731) \
 Ram Shankar Siva Kumar, David R. O'Brien, Kendra Albert, Salome Vilojen. \

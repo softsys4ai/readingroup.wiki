@@ -31,7 +31,6 @@ Subscribe for announcements:
 # Agenda
 ## November 17, 2020
 ["TBD"]() \
- \
 **Moderator: Roy**
 
 ## November 6, 2020

@@ -29,15 +29,15 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
-## November 6, 2020
-["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \
-Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
-**Moderator: Shuge**
-
 ## November 17, 2020
 ["TBD"]() \
  \
 **Moderator: Roy**
+
+## November 6, 2020
+["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \
+Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
+**Moderator: Shuge**
 
 ## October 30, 2020
 ["Law and Adversarial Machine Learning"](https://arxiv.org/abs/1810.10731) \

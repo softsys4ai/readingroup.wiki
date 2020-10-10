@@ -29,7 +29,7 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
-## November 17, 2020
+## November 13, 2020
 ["TBD"]() \
 **Moderator: Roy**
 

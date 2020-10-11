@@ -14,7 +14,7 @@ Franc¸ois Chollet. \
 
 
 ## Oct. 21, 2020
-["HAQ: Hardware-Aware Automated Quantization with Mixed Precision"](https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_HAQ_Hardware-Aware_Automated_Quantization_With_Mixed_Precision_CVPR_2019_paper.pdf)
+["HAQ: Hardware-Aware Automated Quantization with Mixed Precision"](https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_HAQ_Hardware-Aware_Automated_Quantization_With_Mixed_Precision_CVPR_2019_paper.pdf) \
 Kuan Wang, Zhijian Liu, Yujun Lin, Ji Lin, and Song Han \
 **Moderator: Roy**
 

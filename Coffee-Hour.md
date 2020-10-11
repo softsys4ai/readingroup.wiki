@@ -8,7 +8,7 @@ Subscribe for announcements:
 
 # Agenda
 ## Oct. 28, 2020
-["On the Measure of Intelligence"  Part II](https://arxiv.org/pdf/1911.01547.pdf) \
+(_tentative plan_)["On the Measure of Intelligence"  Part II](https://arxiv.org/pdf/1911.01547.pdf) \
 Franc¸ois Chollet. \
 **Moderator: Pooyan**
 

@@ -7,15 +7,23 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
-## Oct. 21, 2020
-TBD \
-**Moderator: Jianhai**
-
-
-## Oct. 14, 2020
+## Oct. 28, 2020
 ["On the Measure of Intelligence"  Part II](https://arxiv.org/pdf/1911.01547.pdf) \
 Franc¸ois Chollet. \
 **Moderator: Pooyan**
+
+
+## Oct. 21, 2020
+["HAQ: Hardware-Aware Automated Quantization with Mixed Precision"](https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_HAQ_Hardware-Aware_Automated_Quantization_With_Mixed_Precision_CVPR_2019_paper.pdf)
+Kuan Wang, Zhijian Liu, Yujun Lin, Ji Lin, and Song Han \
+**Moderator: Roy**
+
+
+## Oct. 14, 2020
+["TBD"]() \
+TBD. \
+**Moderator: Jianhai**
+
 
 ## Oct. 7, 2020
 ["Variational Quantum Circuits for Deep Reinforcement Learning"](https://arxiv.org/pdf/1907.00397.pdf) \

@@ -49,8 +49,8 @@ Daniel Bolya, Chong Zhou, Fanyi Xiao, Yong Jae Lee. \
 **Moderator: Rabab**
 
 ## October 16, 2020
-["TBD"]() \
-TBD. \
+["Causal Bayesian Optimization"](http://proceedings.mlr.press/v108/aglietti20a/aglietti20a.pdf) \
+Virginia Aglietti, Xiaoyu Lu, Andrei Paleyes, Javier González. \
 **Moderator: Shahriar** 
 
 ## October 9, 2020

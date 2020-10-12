@@ -20,8 +20,8 @@ Kuan Wang, Zhijian Liu, Yujun Lin, Ji Lin, and Song Han \
 
 
 ## Oct. 14, 2020
-["TBD"]() \
-TBD. \
+["Language as an Abstraction for Hierarchical Deep Reinforcement Learning"](https://papers.nips.cc/paper/9139-language-as-an-abstraction-for-hierarchical-deep-reinforcement-learning.pdf) \
+Yiding Jiang, Shixiang Gu, Kevin Murphy, Chelsea Finn. \
 **Moderator: Jianhai**
 
 

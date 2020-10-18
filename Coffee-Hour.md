@@ -7,10 +7,16 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
-## Oct. 28, 2020
+## Nov. 4, 2020
 (_tentative plan_)["On the Measure of Intelligence"  Part II](https://arxiv.org/pdf/1911.01547.pdf) \
 Franc¸ois Chollet. \
 **Moderator: Pooyan**
+
+
+## Oct. 28, 2020
+[TBD] \
+TBD \
+**Moderator: Rojina**
 
 
 ## Oct. 21, 2020

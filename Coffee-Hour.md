@@ -14,8 +14,8 @@ Franc¸ois Chollet. \
 
 
 ## Oct. 28, 2020
-[TBD] \
-TBD \
+["Human-centric dialog training via offline reinforcement learning"](https://arxiv.org/abs/2010.05848v1) \
+Natasha Jaques, Judy Hanwen Shen, Asma Ghandeharioun, Craig Ferguson, Agata Lapedriza, Noah Jones, Shixiang Shane Gu, Rosalind Picard \
 **Moderator: Rojina**
 
 

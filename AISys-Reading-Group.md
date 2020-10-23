@@ -30,8 +30,10 @@ Subscribe for announcements:
 
 # Agenda
 ## November 13, 2020
-["TBD"]() \
-**Moderator: Roy**
+["LAMBDANETWORKS: MODELING LONG-RANGE INTERACTIONS WITHOUT ATTENTION"](https://openreview.net/pdf?id=xTJEN-ggl1b) \
+[code](https://github.com/lucidrains/lambda-networks) \
+Paper under double-blind review (Under review as a conference paper at ICLR 2021) \
+**Moderator: Bharat**
 
 ## November 6, 2020
 ["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \

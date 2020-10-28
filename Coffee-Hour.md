@@ -15,7 +15,7 @@ Franc¸ois Chollet. \
 ## Nov. 4, 2020
 [TBD](TBD) \
 TBD. \
-**Moderator: Nawras**
+**Moderator: TBD**
 
 
 ## Oct. 28, 2020

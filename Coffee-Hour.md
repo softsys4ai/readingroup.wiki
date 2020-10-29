@@ -12,6 +12,11 @@ Subscribe for announcements:
 Franc¸ois Chollet. \
 **Moderator: Pooyan**
 
+## Nov. 11, 2020
+["Fast reinforcement learning with generalized policy updates"](https://www.pnas.org/content/pnas/early/2020/08/13/1907370117.full.pdf) \
+André Barreto,  Shaobo Hou, Diana Borsa, David Silver, and Doina Precup. \
+**Moderator: Jianhai**
+
 ## Nov. 4, 2020
 [TBD](TBD) \
 TBD. \

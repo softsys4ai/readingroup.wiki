@@ -36,8 +36,8 @@ Paper under double-blind review (Under review as a conference paper at ICLR 2021
 **Moderator: Bharat**
 
 ## November 6, 2020
-["Beyond Accuracy: Behavioral Testing of NLP models with CheckList"](https://arxiv.org/pdf/2005.04118.pdf) \
-Marco Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, Sameer Singh \
+["Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting"](https://papers.nips.cc/paper/5955-convolutional-lstm-network-a-machine-learning-approach-for-precipitation-nowcasting.pdf) \
+Xingjian Shi, Zhourong Chen, Hao Wang, and Dit-Yan Yeung \
 **Moderator: Shuge**
 
 ## October 30, 2020

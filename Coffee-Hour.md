@@ -18,9 +18,9 @@ André Barreto,  Shaobo Hou, Diana Borsa, David Silver, and Doina Precup. \
 **Moderator: Jianhai**
 
 ## Nov. 4, 2020
-[TBD](TBD) \
-TBD. \
-**Moderator: TBD**
+["Text-based RL Agents with Commonsense Knowledge: New Challenges, Environments and Baselines"](https://arxiv.org/pdf/2010.03790.pdf) \
+Keerthiram Murugesan , Mattia Atzeni , Pavan Kapanipathi , Pushkar Shukla , Sadhana Kumaravel , Gerald Tesauro , Kartik Talamadupula , Mrinmaya Sachan , Murray Campbell. \
+**Moderator: Kausik and Biplav**
 
 
 ## Oct. 28, 2020

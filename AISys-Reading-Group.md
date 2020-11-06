@@ -29,6 +29,16 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## November 27, 2020
+["Deep Compositional Captioning: Describing Novel Object Categories without Paired Training Data"](https://arxiv.org/pdf/1511.05284.pdf) \
+Lisa Anne Hendricks, Subhashini Venugopalan, Marcus Rohrbach, Raymond Mooney, Kate Saenko, and Trevor Darrell \
+**Moderator: Kimia**
+
+## November 20, 2020
+[TBD]() \
+TBD \
+**Moderator: TBD**
+
 ## November 13, 2020
 ["LAMBDANETWORKS: MODELING LONG-RANGE INTERACTIONS WITHOUT ATTENTION"](https://openreview.net/pdf?id=xTJEN-ggl1b) \
 [code](https://github.com/lucidrains/lambda-networks) \

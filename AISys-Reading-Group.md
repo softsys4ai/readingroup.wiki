@@ -42,6 +42,7 @@ TBD \
 ## November 13, 2020
 ["LAMBDANETWORKS: MODELING LONG-RANGE INTERACTIONS WITHOUT ATTENTION"](https://openreview.net/pdf?id=xTJEN-ggl1b) \
 [code](https://github.com/lucidrains/lambda-networks) \
+additional materials: [material 1](https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/), [material 2](http://jalammar.github.io/illustrated-transformer/) \
 Paper under double-blind review (Under review as a conference paper at ICLR 2021) \
 **Moderator: Bharat**
 

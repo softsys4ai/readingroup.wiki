@@ -23,9 +23,9 @@ TBD \
 **Moderator: TBD**
 
 ## Nov. 18, 2020
-[TBD]() \
-TBD \
-**Moderator: TBD**
+**Canceled** \
+Canceled \
+**Moderator: NA**
 
 ## Nov. 11, 2020
 ["Fast reinforcement learning with generalized policy updates"](https://www.pnas.org/content/pnas/early/2020/08/13/1907370117.full.pdf) \

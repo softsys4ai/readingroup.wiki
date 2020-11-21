@@ -34,12 +34,12 @@ Subscribe for announcements:
 TBD \
 **Moderator: Shahriar**
 
-## November 4, 2020
+## December 4, 2020
 ["Deep Compositional Captioning: Describing Novel Object Categories without Paired Training Data"](https://arxiv.org/pdf/1511.05284.pdf) \
 Lisa Anne Hendricks, Subhashini Venugopalan, Marcus Rohrbach, Raymond Mooney, Kate Saenko, and Trevor Darrell \
 **Moderator: Kimia**
 
-## November 4, 2020
+## November 27, 2020
 **Happy Thanksgiving!** :turkey:
 
 ## November 20, 2020

@@ -13,9 +13,7 @@ Franc¸ois Chollet. \
 **Moderator: Pooyan**
 
 ## Dec. 2, 2020
-[TBD]() \
-TBD \
-**Moderator: TBD**
+**Happy Thanksgiving!** :turkey:
 
 ## Nov. 25, 2020
 [TBD]() \

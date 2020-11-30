@@ -7,6 +7,11 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## Dec. 16, 2020
+[TBD]() \
+TBD \
+**Moderator: Jianhai**
+
 ## Dec. 9, 2020
 [TBD]() \
 TBD \

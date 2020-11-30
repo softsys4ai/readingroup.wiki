@@ -24,8 +24,8 @@ TBD \
 **Moderator: Forest**
 
 ## Dec. 2, 2020
-[TBD]() \
-TBD \
+[Learning Causal Models Online](https://arxiv.org/pdf/2006.07461.pdf) \
+Khurram Javed, Martha White, Yoshua Bengio \
 **Moderator: Pooyan**
 
 ## Nov. 25, 2020

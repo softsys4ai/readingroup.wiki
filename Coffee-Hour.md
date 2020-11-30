@@ -7,6 +7,12 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## Dec. 30, 2020
+**Happy New Year!** :fireworks:
+
+## Dec. 23, 2020
+**Merry Christmas!** :santa: :christmas_tree:
+
 ## Dec. 16, 2020
 [TBD]() \
 TBD \

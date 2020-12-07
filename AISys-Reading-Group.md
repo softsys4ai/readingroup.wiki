@@ -38,11 +38,11 @@ Subscribe for announcements:
 ## December 18, 2020
 ["TBD"]() \
 TBD \
-**Moderator: Ying**
+**Moderator: Forest**
 
 ## December 11, 2020
-["TBD"]() \
-TBD \
+["Excursion Search for Constrained Bayesian Optimization under a Limited Budget of Failures"](https://arxiv.org/pdf/2005.07443.pdf) \
+Alonso Marco, Alexander von Rohr, Dominik Baumann, Jose Miguel Hernandez-Lobato, Sebastian Trimpe \
 **Moderator: Shahriar**
 
 ## December 4, 2020

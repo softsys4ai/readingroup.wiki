@@ -41,9 +41,9 @@ TBD \
 **Moderator: Forest**
 
 ## December 11, 2020
-["Excursion Search for Constrained Bayesian Optimization under a Limited Budget of Failures"](https://arxiv.org/pdf/2005.07443.pdf) \
-Alonso Marco, Alexander von Rohr, Dominik Baumann, Jose Miguel Hernandez-Lobato, Sebastian Trimpe \
-**Moderator: Shahriar**
+["On Sampled Metrics for Item Recommendation"](https://dl.acm.org/doi/pdf/10.1145/3394486.3403226) \
+Walid Krichene, Steffen Rendle \
+**Moderator: Shuge**
 
 ## December 4, 2020
 ["Deep Compositional Captioning: Describing Novel Object Categories without Paired Training Data"](https://arxiv.org/pdf/1511.05284.pdf) \

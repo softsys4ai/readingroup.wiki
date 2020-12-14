@@ -46,8 +46,8 @@ TBD \
 **Merry Christmas!** :santa: :christmas_tree:
 
 ## December 18, 2020
-["TBD"]() \
-TBD \
+["Learning Differentiable Programs with Admissible Neural Heuristics"](https://proceedings.neurips.cc/paper/2020/file/342285bb2a8cadef22f667eeb6a63732-Paper.pdf) \
+Ameesh Shah, Eric Zhan, Jennifer J. Sun, Abhinav Verma, Yisong Yue, Swarat Chaudhuri \
 **Moderator: Forest**
 
 ## December 11, 2020

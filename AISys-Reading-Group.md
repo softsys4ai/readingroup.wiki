@@ -30,7 +30,7 @@ Subscribe for announcements:
 
 # Agenda
 ## January 22, 2021
-["Continuous control with deep reinforcement learning"](https://arxiv.org/abs/1509.02971) \ 
+["Continuous control with deep reinforcement learning"](https://arxiv.org/abs/1509.02971) \
 Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra \
 **Moderator: Xin Zhao**
 

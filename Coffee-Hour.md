@@ -24,8 +24,8 @@ Peter Sunehag, Guy Lever, Audrunas Gruslys, Wojciech Marian Czarnecki, Vinicius 
 **Merry Christmas!** :santa: :christmas_tree:
 
 ## Dec. 16, 2020
-[TBD]() \
-TBD \
+["Learning Compositional Neural Programs with Recursive Tree Search and Planning"](https://arxiv.org/abs/1905.12941) \
+Thomas Pierrot, Guillaume Ligner, Scott Reed, Olivier Sigaud, Nicolas Perrin, Alexandre Laterre, David Kas, Karim Beguir, Nando de Freitas \
 **Moderator: Jianhai**
 
 ## Dec. 9, 2020

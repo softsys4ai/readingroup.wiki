@@ -40,8 +40,8 @@ Alexander D'Amour, Katherine Heller, Dan Moldovan, Ben Adlam, Babak Alipanahi, A
 **Moderator: Bharat**
 
 ## January 8, 2021
-["TBD"]() \
-TBD \
+["Theoretically Principled Trade-off between Robustness and Accuracy"](https://arxiv.org/abs/1901.08573) \
+Hongyang Zhang, Yaodong Yu, Jiantao Jiao, Eric P. Xing, Laurent El Ghaoui, Michael I. Jordan \
 **Moderator: Ying**
 
 ## Jan. 1, 2021

@@ -7,6 +7,11 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## Jan. 20, 2020
+[TBD]()  \
+TBD \
+**Moderator: Jianhai**
+
 ## Jan. 13, 2020
 ["Value-Decomposition Networks For Cooperative Multi-Agent Learning"](https://arxiv.org/abs/1706.05296) (Continue) \
 Peter Sunehag, Guy Lever, Audrunas Gruslys, Wojciech Marian Czarnecki, Vinicius Zambaldi, Max Jaderberg, Marc Lanctot, Nicolas Sonnerat, Joel Z. Leibo, Karl Tuyls, Thore Graepel \

@@ -42,6 +42,7 @@ Alexander D'Amour, Katherine Heller, Dan Moldovan, Ben Adlam, Babak Alipanahi, A
 ## January 8, 2021
 ["Theoretically Principled Trade-off between Robustness and Accuracy"](https://arxiv.org/abs/1901.08573) \
 Hongyang Zhang, Yaodong Yu, Jiantao Jiao, Eric P. Xing, Laurent El Ghaoui, Michael I. Jordan \
+[Talk](https://slideslive.com/38918113/theoretically-principled-tradeoff-between-robustness-and-accuracy) \
 **Moderator: Ying**
 
 ## Jan. 1, 2021

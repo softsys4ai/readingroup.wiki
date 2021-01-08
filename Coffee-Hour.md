@@ -13,8 +13,8 @@ TBD \
 **Moderator: Jianhai**
 
 ## Jan. 13, 2020
-["Value-Decomposition Networks For Cooperative Multi-Agent Learning"](https://arxiv.org/abs/1706.05296) (Continue) \
-Peter Sunehag, Guy Lever, Audrunas Gruslys, Wojciech Marian Czarnecki, Vinicius Zambaldi, Max Jaderberg, Marc Lanctot, Nicolas Sonnerat, Joel Z. Leibo, Karl Tuyls, Thore Graepel \
+[TBD]()  \
+TBD \
 **Moderator: Nawras**
 
 ## Jan. 6, 2020

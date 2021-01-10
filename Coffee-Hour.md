@@ -13,8 +13,8 @@ TBD \
 **Moderator: Jianhai**
 
 ## Jan. 13, 2020
-[TBD]()  \
-TBD \
+[Neural Adaptive Video Streaming with Pensieve](https://people.csail.mit.edu/hongzi/content/publications/Pensieve-Sigcomm17.pdf)  \
+Hongzi Mao, Ravi Netravali, Mohammad Alizadeh \
 **Moderator: Nawras**
 
 ## Jan. 6, 2020

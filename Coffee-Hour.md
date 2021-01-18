@@ -7,6 +7,11 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## January 22, 2021
+["Continuous control with deep reinforcement learning"](https://arxiv.org/abs/1509.02971) \
+Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra \
+**Moderator: Xin Zhao**
+
 ## Jan. 20, 2020
 [Evolving Reinforcement Learning Algorithms](https://arxiv.org/pdf/2101.03958.pdf)  \
 Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra \

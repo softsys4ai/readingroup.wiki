@@ -29,10 +29,11 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+
 ## January 22, 2021
-["Continuous control with deep reinforcement learning"](https://arxiv.org/abs/1509.02971) \
-Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra \
-**Moderator: Xin Zhao**
+["Reconsidering Generative Objectives For Counterfactual Reasoning"](http://www.datascienceassn.org/sites/default/files/Reconsidering%20Generative%20Objectives%20For%20Counterfactual%20Reasoning.pdf) \
+Danni Lu1, Chenyang Tao, Junya Chen, Fan Li, Feng Guo, Lawrence Carin \
+**Moderator: Shuge Lei**
 
 ## January 15, 2021
 ["Underspecification Presents Challenges for Credibility in Modern Machine Learning"](https://arxiv.org/abs/2011.03395) \

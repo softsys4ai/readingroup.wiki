@@ -8,8 +8,8 @@ Subscribe for announcements:
 
 # Agenda
 ## Jan. 20, 2020
-[TBD]()  \
-TBD \
+[Evolving Reinforcement Learning Algorithms](https://arxiv.org/pdf/2101.03958.pdf)  \
+Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra \
 **Moderator: Jianhai**
 
 ## Jan. 13, 2020

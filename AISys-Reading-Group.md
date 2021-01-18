@@ -32,7 +32,7 @@ Subscribe for announcements:
 
 ## January 22, 2021
 ["Reconsidering Generative Objectives For Counterfactual Reasoning"](http://www.datascienceassn.org/sites/default/files/Reconsidering%20Generative%20Objectives%20For%20Counterfactual%20Reasoning.pdf) \
-Danni Lu1, Chenyang Tao, Junya Chen, Fan Li, Feng Guo, Lawrence Carin \
+Danni Lu, Chenyang Tao, Junya Chen, Fan Li, Feng Guo, Lawrence Carin \
 **Moderator: Shuge Lei**
 
 ## January 15, 2021

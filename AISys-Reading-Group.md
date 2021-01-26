@@ -29,6 +29,10 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+## January 29, 2021
+["How Can I Explain This to You? An Empirical Study of Deep Neural Network Explanation Methods"](https://proceedings.neurips.cc/paper/2020/file/2c29d89cc56cdb191c60db2f0bae796b-Paper.pdf) \
+Jeya Vikranth Jeyakumar, Joseph Noor, Yu-Hsi Cheng, Luis Garcia, Mani Srivastava \
+**Moderator: Biplav Srivastava**
 
 ## January 22, 2021
 ["Reconsidering Generative Objectives For Counterfactual Reasoning"](http://www.datascienceassn.org/sites/default/files/Reconsidering%20Generative%20Objectives%20For%20Counterfactual%20Reasoning.pdf) \

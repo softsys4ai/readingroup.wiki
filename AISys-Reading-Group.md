@@ -29,6 +29,21 @@ Subscribe for announcements:
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
 # Agenda
+
+## February 19, 2021
+TBD
+**Moderator: Marco**
+
+## February 12, 2021
+TBD
+**Moderator: Forest**
+
+## February 5, 2021
+["Entropic Causal Inference"]
+(https://ojs.aaai.org/index.php/AAAI/article/view/10674) \
+Murat Kocaoglu, Alexandros G. Dimakis, Sriram Vishwanath, Babak Hassibi\
+**Moderator: Mohammad Ali Javidian**
+
 ## January 29, 2021
 ["How Can I Explain This to You? An Empirical Study of Deep Neural Network Explanation Methods"](https://proceedings.neurips.cc/paper/2020/file/2c29d89cc56cdb191c60db2f0bae796b-Paper.pdf) \
 Jeya Vikranth Jeyakumar, Joseph Noor, Yu-Hsi Cheng, Luis Garcia, Mani Srivastava \

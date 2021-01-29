@@ -31,11 +31,11 @@ Subscribe for announcements:
 # Agenda
 
 ## February 19, 2021
-TBD
+TBD\
 **Moderator: Marco**
 
 ## February 12, 2021
-TBD
+TBD\
 **Moderator: Forest**
 
 ## February 5, 2021

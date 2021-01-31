@@ -39,8 +39,7 @@ TBD\
 **Moderator: Forest**
 
 ## February 5, 2021
-["Entropic Causal Inference"]
-(https://ojs.aaai.org/index.php/AAAI/article/view/10674)\
+["Entropic Causal Inference"](https://ojs.aaai.org/index.php/AAAI/article/view/10674)\
 Murat Kocaoglu, Alexandros G. Dimakis, Sriram Vishwanath, Babak Hassibi\
 **Moderator: Mohammad Ali Javidian**
 

@@ -9,9 +9,9 @@ Each week we will discuss a different paper. The paper to discuss is announced a
 The goals of the reading group are:
 
 * Critical reflection on scientific work
-* Practice of reading and argumentation strategies
+* Practice reading and argumentation strategies
 * Exposure to a broad range of research topics
-* Practice of leading group discussions
+* Practice leading group discussions
 
 We follow these simple rules:
 * **Please read the paper before the meeting**
@@ -40,7 +40,7 @@ TBD\
 
 ## February 5, 2021
 ["Entropic Causal Inference"]
-(https://ojs.aaai.org/index.php/AAAI/article/view/10674) \
+(https://ojs.aaai.org/index.php/AAAI/article/view/10674)\
 Murat Kocaoglu, Alexandros G. Dimakis, Sriram Vishwanath, Babak Hassibi\
 **Moderator: Mohammad Ali Javidian**
 

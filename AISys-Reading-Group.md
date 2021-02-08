@@ -55,7 +55,8 @@ TBD\
 **Moderator: Jianhai; email: suj@email.sc.edu**
 
 ## March 26, 2021
-["Markov Chain Monte Carlo and Variational Inference: Bridging the Gap"](https://arxiv.org/pdf/1410.6460.pdf)
+["Markov Chain Monte Carlo and Variational Inference: Bridging the Gap"](https://arxiv.org/pdf/1410.6460.pdf)\
+Tim Salimans, Algoritmica, Diederik P. Kingma, and Max Welling\
 **Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
 
 ## March 19, 2021
@@ -80,6 +81,7 @@ TBD\
 
 ## February 12, 2021
 ["Drug discovery with explainable artificial intelligence"](https://arxiv.org/pdf/2007.00523.pdf)\
+José Jiménez-Luna+, Francesca Grisoni+, and Gisbert Schneider \
 **Moderator: Forest;  email: foresta@cse.sc.edu**
 
 ## February 5, 2021

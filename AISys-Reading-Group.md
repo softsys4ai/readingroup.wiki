@@ -30,13 +30,57 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 7, 2021
+TBD\
+**Moderator: Marilyn; email: gartley@email.sc.edu**
+
+## April 30, 2021
+TBD\
+**Moderator: Musfiq; email: musfiq14shohan@gmail.com**
+
+## April 23, 2021
+TBD\
+**Moderator: TBD**
+
+## April 16, 2021
+TBD\
+**Moderator: Koppel; email: tkoppel@mailbox.sc.edu**
+
+## April 9, 2021
+TBD\
+**Moderator: Cody; email: shearerc@email.sc.edu**
+
+## April 2, 2021
+TBD\
+**Moderator: Jianhai; email: suj@email.sc.edu**
+
+## March 26, 2021
+["Markov Chain Monte Carlo and Variational Inference: Bridging the Gap"](https://arxiv.org/pdf/1410.6460.pdf)
+**Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
+
+## March 19, 2021
+TBD\
+**Moderator: Ying; email: ymeng@email.sc.edu**
+
+## March 12, 2021
+TBD\
+**Moderator: Fatemeh; email: ghofrani_fatemeh@yahoo.com**
+
+## March 5, 2021
+TBD\
+**Moderator: Shahriar; email: miqbal@email.sc.edu**
+
+## February 26, 2021
+TBD\
+**Moderator: Qi Zhang; email: qz5@cse.sc.edu**
+
 ## February 19, 2021
 TBD\
-**Moderator: Marco**
+**Moderator: Marco; email: mgv@cse.sc.com**
 
 ## February 12, 2021
-TBD\
-**Moderator: Forest**
+["Drug discovery with explainable artificial intelligence"](https://arxiv.org/pdf/2007.00523.pdf)\
+**Moderator: Forest;  email: foresta@cse.sc.edu**
 
 ## February 5, 2021
 ["Entropic Causal Inference"](https://ojs.aaai.org/index.php/AAAI/article/view/10674)\

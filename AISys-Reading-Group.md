@@ -81,7 +81,7 @@ TBD\
 
 ## February 12, 2021
 ["Drug discovery with explainable artificial intelligence"](https://arxiv.org/pdf/2007.00523.pdf)\
-José Jiménez-Luna+, Francesca Grisoni+, and Gisbert Schneider \
+José Jiménez-Luna, Francesca Grisoni, and Gisbert Schneider \
 **Moderator: Forest;  email: foresta@cse.sc.edu**
 
 ## February 5, 2021

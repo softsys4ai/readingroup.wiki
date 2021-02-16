@@ -76,7 +76,8 @@ TBD\
 **Moderator: Qi Zhang; email: qz5@cse.sc.edu**
 
 ## February 19, 2021
-TBD\
+["Learning the Parameters of Bayesian Networks from Uncertain Data"](https://drive.google.com/file/d/1XpKdyWgHRCk7JjRJ-sQFtTqZCtTasJpf/view?usp=sharing)\
+Segev Wasserkrug, Radu Marinescu, Sergey Zeltyn, Evgeny Shindin, Yishai Feldman \
 **Moderator: Marco; email: mgv@cse.sc.com**
 
 ## February 12, 2021

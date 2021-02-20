@@ -72,7 +72,8 @@ TBD\
 **Moderator: Shahriar; email: miqbal@email.sc.edu**
 
 ## February 26, 2021
-TBD\
+["Deep Reinforcement Learning with Dynamic Optimism"](https://arxiv.org/abs/2102.03765)\
+Ted Moskovitz, Jack Parker-Holder, Aldo Pacchiano, Michael Arbel\
 **Moderator: Qi Zhang; email: qz5@cse.sc.edu**
 
 ## February 19, 2021

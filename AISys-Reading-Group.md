@@ -68,7 +68,8 @@ TBD\
 **Moderator: Fatemeh; email: ghofrani_fatemeh@yahoo.com**
 
 ## March 5, 2021
-TBD\
+["On the Relationship between Sum-Product Networks and Bayesian Networks"](https://arxiv.org/pdf/1501.01239.pdf)\
+Han Zhao, Mazen Melibari,Pascal Poupart\
 **Moderator: Shahriar; email: miqbal@email.sc.edu**
 
 ## February 26, 2021

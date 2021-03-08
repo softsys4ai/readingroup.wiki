@@ -65,7 +65,7 @@ TBD\
 
 ## March 12, 2021
 ["Approximating discrete probability distributions with dependence trees"](http://web.cs.iastate.edu/~honavar/chou-liu.pdf)\
-C.K.Chow, C.N.Liu\\
+C.K.Chow, C.N.Liu\
 **Moderator: Fatemeh; email: ghofrani_fatemeh@yahoo.com**
 
 ## March 5, 2021

@@ -60,7 +60,8 @@ Tim Salimans, Algoritmica, Diederik P. Kingma, and Max Welling\
 **Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
 
 ## March 19, 2021
-TBD\
+[“Improving Adversarial Robustness Requires Revisiting Misclassified Examples”](https://openreview.net/pdf?id=rklOg6EFwS)\
+Yisen Wang, Difan Zou, Jinfeng Yi, James Bailey, Xingjun Ma, Quanquan Gu\
 **Moderator: Ying; email: ymeng@email.sc.edu**
 
 ## March 12, 2021

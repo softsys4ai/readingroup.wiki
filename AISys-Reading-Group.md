@@ -2,7 +2,7 @@ Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!
 
 This reading group was inspired by the [SE reading group](https://github.com/cmuvariability/PaperReadingGroup/wiki) at CMU led by Christian Kaestner and Gabriel Ferreira and [ML reading group](http://wp.doc.ic.ac.uk/sml/machine-learning-reading-group/) at Imperial, and we just want to replicate a similar experience at USC. 
 
-The paper reading group meets weekly during the semester to discuss papers in the areas of **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
+The paper reading group meets weekly during the semester to discuss papers in **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
 
 Each week we will discuss a different paper. The paper to discuss is announced about one week in advance by the organizer. All participants are expected to read the paper before the meeting. It is recommended to take notes about insights, questions, and other points potentially worth discussing.
 
@@ -18,7 +18,7 @@ We follow these simple rules:
 * **Engage in the discussions (ask questions, answer questions, discuss insights, discuss writing style)**
 * **Volunteer for moderating paper**
 
-The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
+The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
 **Time and location: Friday 11:00 am in CSE Department, RM 2265. (We are now e-meeting via Zoom)** 
 
@@ -40,7 +40,7 @@ TBD\
 
 ## April 23, 2021
 TBD\
-**Moderator: TBD**
+**Moderator: Jianhai; email: suj@email.sc.edu**
 
 ## April 16, 2021
 TBD\
@@ -51,13 +51,12 @@ TBD\
 **Moderator: Cody; email: shearerc@email.sc.edu**
 
 ## April 2, 2021
-TBD\
-**Moderator: Jianhai; email: suj@email.sc.edu**
-
-## March 26, 2021
 ["Markov Chain Monte Carlo and Variational Inference: Bridging the Gap"](https://arxiv.org/pdf/1410.6460.pdf)\
 Tim Salimans, Algoritmica, Diederik P. Kingma, and Max Welling\
 **Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
+
+## March 26, 2021
+##Cancelled
 
 ## March 19, 2021
 [“Improving Adversarial Robustness Requires Revisiting Misclassified Examples”](https://openreview.net/pdf?id=rklOg6EFwS)\

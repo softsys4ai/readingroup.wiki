@@ -39,8 +39,8 @@ TBD\
 **Moderator: Musfiq; email: musfiq14shohan@gmail.com**
 
 ## April 23, 2021
-TBD\
-**Moderator: Jianhai; email: suj@email.sc.edu**
+["Total Nitrogen Estimation in Agricultural Soils via Aerial Multispectral Imaging and LIBS"]\
+**Moderator: Abir; email: mhossen@emial.sc.edu**
 
 ## April 16, 2021
 TBD\
@@ -48,7 +48,7 @@ TBD\
 
 ## April 9, 2021
 TBD\
-**Moderator: Cody; email: shearerc@email.sc.edu**
+**Moderator: Jianhai; email: suj@email.sc.edu**
 
 ## April 2, 2021
 ["Markov Chain Monte Carlo and Variational Inference: Bridging the Gap"](https://arxiv.org/pdf/1410.6460.pdf)\

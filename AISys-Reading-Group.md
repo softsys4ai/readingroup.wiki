@@ -47,8 +47,8 @@ TBD\
 **Moderator: Koppel; email: tkoppel@mailbox.sc.edu**
 
 ## April 9, 2021
-TBD\
-**Moderator: Jianhai; email: suj@email.sc.edu**
+["Causal inference by using invariant prediction: identification and confidence intervals"](https://arxiv.org/abs/1501.01332)\
+**Moderator: Mohammad Ali Javidian; email: javidian@email.sc.edu**
 
 ## April 2, 2021
 ["Markov Chain Monte Carlo and Variational Inference: Bridging the Gap"](https://arxiv.org/pdf/1410.6460.pdf)\

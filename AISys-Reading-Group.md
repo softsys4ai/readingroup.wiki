@@ -43,7 +43,7 @@ TBD\
 **Moderator: Abir; email: mhossen@emial.sc.edu**
 
 ## April 16, 2021
-TBD\
+["Heart rate variability: An index of brain processing in vegetative state? An artificial intelligence, data mining study"](https://www.sciencedirect.com/science/article/pii/S1388245710004694?casa_token=J0VYkBqmGPcAAAAA:55Up_Qtp54YLb5qOlAnQCJ2zDoCEgah7zNtUnS2iNbf4sb-d_r77UklsoBadVovzu5tykM2jhMQ)\
 **Moderator: Koppel; email: tkoppel@mailbox.sc.edu**
 
 ## April 9, 2021

@@ -39,7 +39,7 @@ TBD\
 **Moderator: Musfiq; email: musfiq14shohan@gmail.com**
 
 ## April 23, 2021
-["Total Nitrogen Estimation in Agricultural Soils via Aerial Multispectral Imaging and LIBS"]\
+["Total Nitrogen Estimation in Agricultural Soils via Aerial Multispectral Imaging and LIBS"](https://drive.google.com/file/d/1fPrB75xDAce49cC0V1moZAP0lThRyFvy/view)\
 **Moderator: Abir; email: mhossen@emial.sc.edu**
 
 ## April 16, 2021

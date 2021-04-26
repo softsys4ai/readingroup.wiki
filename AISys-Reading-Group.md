@@ -35,8 +35,8 @@ TBD\
 **Moderator: Marilyn; email: gartley@email.sc.edu**
 
 ## April 30, 2021
-TBD\
-**Moderator: Musfiq; email: musfiq14shohan@gmail.com**
+['Representation Learning via Invariant Causal Mechanisms; 2020'](https://arxiv.org/abs/2010.07922)\
+**Moderator: Pooyan; email: pjamshid@cse.sc.edu**
 
 ## April 23, 2021
 ["Total Nitrogen Estimation in Agricultural Soils via Aerial Multispectral Imaging and LIBS"](https://drive.google.com/file/d/1fPrB75xDAce49cC0V1moZAP0lThRyFvy/view)\

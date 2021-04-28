@@ -108,11 +108,21 @@ Danni Lu, Chenyang Tao, Junya Chen, Fan Li, Feng Guo, Lawrence Carin \
 Alexander D'Amour, Katherine Heller, Dan Moldovan, Ben Adlam, Babak Alipanahi, Alex Beutel, Christina Chen, Jonathan Deaton, Jacob Eisenstein, Matthew D. Hoffman, Farhad Hormozdiari, Neil Houlsby, Shaobo Hou, Ghassen Jerfel, Alan Karthikesalingam, Mario Lucic, Yian Ma, Cory McLean, Diana Mincu, Akinori Mitani, Andrea Montanari, Zachary Nado, Vivek Natarajan, Christopher Nielson, Thomas F. Osborne, Rajiv Raman, Kim Ramasamy, Rory Sayres, Jessica Schrouff, Martin Seneviratne, Shannon Sequeira, Harini Suresh, Victor Veitch, Max Vladymyrov, Xuezhi Wang, Kellie Webster, Steve Yadlowsky, Taedong Yun, Xiaohua Zhai, D. Sculley \
 **Moderator: Bharat**
 
+## January 13, 2021
+["Neural Adaptive Video Streaming with Pensieve"](https://people.csail.mit.edu/hongzi/content/publications/Pensieve-Sigcomm17.pdf) \
+ Hongzi Mao, Ravi Netravali, Mohammad Alizadeh\
+**Moderator: Nawras**
+
 ## January 8, 2021
 ["Theoretically Principled Trade-off between Robustness and Accuracy"](https://arxiv.org/abs/1901.08573) \
 Hongyang Zhang, Yaodong Yu, Jiantao Jiao, Eric P. Xing, Laurent El Ghaoui, Michael I. Jordan \
 [Talk](https://slideslive.com/38918113/theoretically-principled-tradeoff-between-robustness-and-accuracy) \
 **Moderator: Ying**
+
+## January 6, 2021
+["Value-Decomposition Networks For Cooperative Multi-Agent Learning"](https://arxiv.org/abs/1706.05296)\
+Peter Sunehag, Guy Lever, Audrunas Gruslys, Wojciech Marian Czarnecki, Vinicius Zambaldi, Max Jaderberg, Marc Lanctot, Nicolas Sonnerat, Joel Z. Leibo, Karl Tuyls, Thore Graepel \
+**Moderator: Nawras**
 
 ## Jan. 1, 2021
 **Happy New Year!** :fireworks:

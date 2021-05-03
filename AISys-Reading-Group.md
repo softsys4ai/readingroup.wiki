@@ -31,7 +31,8 @@ Subscribe for announcements:
 # Agenda
 
 ## May 7, 2021
-TBD\
+['Reasons, Values, Stakeholders: A Philosophical Framework for Explainable Artificial Intelligence'](https://arxiv.org/abs/2103.00752)\
+Atoosa Kasirzadeh\
 **Moderator: Marilyn; email: gartley@email.sc.edu**
 
 ## April 30, 2021

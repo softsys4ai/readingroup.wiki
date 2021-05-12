@@ -31,7 +31,7 @@ Subscribe for announcements:
 # Agenda
 
 ## May 14, 2021
-['Learning Independent Causal Mechanisms'](Learning Independent Causal Mechanisms)\
+['Learning Independent Causal Mechanisms'](http://proceedings.mlr.press/v80/parascandolo18a/parascandolo18a.pdf)\
 Giambattista Parascandolo, Niki Kilbertus, Mateo Rojas-Carulla, Bernhard Scholkopf\
 **Moderator: Pooyan; email: pjamshid@cse.sc.edu**
 

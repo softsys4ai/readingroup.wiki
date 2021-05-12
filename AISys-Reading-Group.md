@@ -30,6 +30,12 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 14, 2021
+['Learning Independent Causal Mechanisms'](Learning Independent Causal Mechanisms)\
+Giambattista Parascandolo, Niki Kilbertus, Mateo Rojas-Carulla, Bernhard Scholkopf\
+**Moderator: Pooyan; email: pjamshid@cse.sc.edu**
+
+
 ## May 7, 2021
 ['Reasons, Values, Stakeholders: A Philosophical Framework for Explainable Artificial Intelligence'](https://arxiv.org/abs/2103.00752)\
 Atoosa Kasirzadeh\

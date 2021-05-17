@@ -30,11 +30,15 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 21, 2021
+['CAUSAL DISCOVERY WITH REINFORCEMENT LEARNING'](https://arxiv.org/abs/1906.04477)\
+Shengyu Zhu, Ignavier Ng, Zhitang Chen\
+**Moderator: Musfiq; email: musfiq14shohan@gmail.com**
+
 ## May 14, 2021
 ['Learning Independent Causal Mechanisms'](http://proceedings.mlr.press/v80/parascandolo18a/parascandolo18a.pdf)\
 Giambattista Parascandolo, Niki Kilbertus, Mateo Rojas-Carulla, Bernhard Scholkopf\
 **Moderator: Pooyan; email: pjamshid@cse.sc.edu**
-
 
 ## May 7, 2021
 ['Reasons, Values, Stakeholders: A Philosophical Framework for Explainable Artificial Intelligence'](https://arxiv.org/abs/2103.00752)\

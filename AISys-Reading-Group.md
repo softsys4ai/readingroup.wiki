@@ -30,6 +30,11 @@ Subscribe for announcements:
 
 # Agenda
 
+## May 28, 2021
+['Representing Partial Programs with Blended Abstract Semantics'](https://arxiv.org/pdf/2012.12964.pdf)\
+Maxwell Nye, Yewen Pu, Matthew Bowers, Jacob Andreas, Joshua B. Tenenbaum, Armando Solar-Lezama\
+**Moderator: Jianhai; email: suj@email.sc.edu**
+
 ## May 21, 2021
 ['CAUSAL DISCOVERY WITH REINFORCEMENT LEARNING'](https://arxiv.org/abs/1906.04477)\
 Shengyu Zhu, Ignavier Ng, Zhitang Chen\

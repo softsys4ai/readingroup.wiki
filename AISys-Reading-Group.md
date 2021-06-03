@@ -30,6 +30,12 @@ Subscribe for announcements:
 
 # Agenda
 
+## June 4, 2021
+['Towards causal generative scene models via competition of experts'](https://arxiv.org/abs/2004.12906)\
+Julius von Kügelgen, Ivan Ustyuzhaninov, Peter Gehler, Matthias Bethge, Bernhard Schölkopf\
+**Moderator: Hamed; email: damirchi@email.sc.edu**
+
+
 ## May 28, 2021
 ['Representing Partial Programs with Blended Abstract Semantics'](https://arxiv.org/pdf/2012.12964.pdf)\
 Maxwell Nye, Yewen Pu, Matthew Bowers, Jacob Andreas, Joshua B. Tenenbaum, Armando Solar-Lezama\

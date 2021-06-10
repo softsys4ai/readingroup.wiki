@@ -30,6 +30,14 @@ Subscribe for announcements:
 
 # Agenda
 
+
+## June 11, 2021
+['Knowledge-infused Mining and Learning'](https://docs.google.com/presentation/d/1tgHVguC3_XSRgw8e36SsWgTZIvqD4tgslCKEwXcnsVc/edit#slide=id.g35f391192_00)\
+Manas Gaur\
+ICWSM2021 workshop: ['Knowledge In, Wisdom Out: Explainable Data for AI'](https://docs.google.com/presentation/d/1xS8v2yAyAgw6lW2g1FiK4g3HFzPC7r6zAaoyjDRSRRw/edit#slide=id.g35f391192_00)\
+Kaushik Roy, Usha Lokala, Manas Gaur, Amit Sheth\
+**Moderator: Manas Gaur; email: MGAUR@email.sc.edu**
+
 ## June 4, 2021
 ['Towards causal generative scene models via competition of experts'](https://arxiv.org/abs/2004.12906)\
 Julius von Kügelgen, Ivan Ustyuzhaninov, Peter Gehler, Matthias Bethge, Bernhard Schölkopf\

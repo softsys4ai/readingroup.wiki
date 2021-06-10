@@ -33,7 +33,7 @@ Subscribe for announcements:
 
 ## June 11, 2021
 ['Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks'](https://arxiv.org/pdf/2005.11401.pdf)\
-Patrick Lewis†, Ethan Perez,Aleksandra Piktus†, et al.\
+Patrick Lewis, Ethan Perez,Aleksandra Piktus, et al.\
 **Moderator: Manas Gaur; email: MGAUR@email.sc.edu**
 
 ## June 4, 2021

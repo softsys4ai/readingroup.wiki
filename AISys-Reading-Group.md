@@ -1,8 +1,6 @@
 Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!
 
-This reading group was inspired by the [SE reading group](https://github.com/cmuvariability/PaperReadingGroup/wiki) at CMU led by Christian Kaestner and Gabriel Ferreira and [ML reading group](http://wp.doc.ic.ac.uk/sml/machine-learning-reading-group/) at Imperial, and we just want to replicate a similar experience at USC. 
-
-The paper reading group meets weekly during the semester to discuss papers in **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
+The paper reading group meets weekly during the Fall, Spring, and Summer semesters to discuss papers in **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
 
 Each week we will discuss a different paper. The paper to discuss is announced about one week in advance by the organizer. All participants are expected to read the paper before the meeting. It is recommended to take notes about insights, questions, and other points potentially worth discussing.
 
@@ -18,7 +16,15 @@ We follow these simple rules:
 * **Engage in the discussions (ask questions, answer questions, discuss insights, discuss writing style)**
 * **Volunteer for moderating paper**
 
-The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
+Guideline for selecting papers:
+* Make sure you know the interests of the group, look at previous papers, and select a paper that lies in the interests of the group
+* Make sure the paper is solid with a very high quality preferably published on top venues but could be a preprint from a top researcher which is not published yet.
+* Do not select your own paper or by an author from the group. We only read papers from others.
+* If you are not sure about the quality or relevance of a paper, please feel free to contact the organizer.
+* Preferably select a paper in your area and you are confident that you can understand a good part of the paper and can discuss it in depth. 
+* You do not necessarily need to prepare slides for your presentation, I would suggest walking through the paper, but if you prefer to prepare slides, that is also fine.
+
+The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week. 
 
 **Time and location: Friday 11:00 am in CSE Department, RM 2265. (We are now e-meeting via Zoom)** 
 

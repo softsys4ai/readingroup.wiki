@@ -36,12 +36,44 @@ Subscribe for announcements:
 
 # Agenda
 
+## Aug 6, 2021
+Inductive Bias for Large Language Models\
+**Moderator: Bharat; email: bjoshi@email.sc.edu**
+
+## July 30, 2021
+['Decision Transformer: Reinforcement Learning via Sequence Modeling'](https://arxiv.org/abs/2106.01345)\
+**Moderator: Bharat; email: bjoshi@email.sc.edu**
+
+## July 23, 2021
+TBD\
+**Moderator: Mahdi; email: msharifi@email.sc.edu**
+
+## July 16, 2021
+['DEEP LEARNING FOR SYMBOLIC MATHEMATICS'](https://arxiv.org/pdf/1912.01412.pdf)\
+**Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
+
+## July 9, 2021
+TBD\
+**Moderator: Fatemeh; email: ghofrani_fatemeh@yahoo.com**
+
+## July 2, 2021
+How to read a paper\
+**Moderator: Pooyan; email: Mpjamshid@cse.sc.edu**
+
+## June 25, 2021
+['Relational Reinforcement Learning'](https://link.springer.com/content/pdf/10.1023/a:1007694015589.pdf)\
+**Moderator: Forest; email: foresta@cse.sc.edu**
+
+## June 18, 2021
+['Discussion regarding the group reading'](https://www.dropbox.com/sh/4zz77ylum7pv33k/AAAYJ5_tgNNAaRjluHKDqZRVa?dl=0)\
+['Recording Video'](https://www.dropbox.com/sh/4zz77ylum7pv33k/AAAYJ5_tgNNAaRjluHKDqZRVa?dl=0)\
+**Moderator: Pooyan; email: Mpjamshid@cse.sc.edu**
+
 
 ## June 11, 2021
 ['Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks'](https://arxiv.org/pdf/2005.11401.pdf)\
 ['slides'](https://docs.google.com/presentation/d/1J8wEEv5OvxTlT7fuatmgtBev124wuF6ZSamJDzDF7-s/edit?usp=sharing)\
 Patrick Lewis, Ethan Perez,Aleksandra Piktus, et al.\
-
 **Moderator: Manas Gaur; email: MGAUR@email.sc.edu**
 
 ## June 4, 2021

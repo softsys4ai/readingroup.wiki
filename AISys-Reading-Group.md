@@ -1,4 +1,4 @@
-Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!
+**Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!**
 
 The paper reading group meets weekly during the Fall, Spring, and Summer semesters to discuss papers in **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
 
@@ -60,7 +60,7 @@ Subscribe for announcements:
 
 Slack for the reading group(join to communicate with the group members):
 
-* **['Join the Slack'](https://join.slack.com/t/slack-9ha7263/shared_invite/zt-rtgldnon-i14KSM1G_FAMIg4Erx6T9g)**
+* **[Join the Slack](https://join.slack.com/t/slack-9ha7263/shared_invite/zt-rtgldnon-i14KSM1G_FAMIg4Erx6T9g)**
 
 
 

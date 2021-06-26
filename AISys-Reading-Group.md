@@ -15,7 +15,7 @@ We follow these simple rules:
 * **Please read the paper before the meeting; set a 1-2h reminder on your schedule**
 * **Engage in the discussions (ask questions, answer questions, discuss insights, discuss writing style)**
 * **Volunteer for moderating paper**
-* **A 2-min feedback form after each session.
+* **A 2-min feedback form after each session**
 
 Guideline for selecting papers:
 * Make sure you know the interests of the group, look at previous papers, and select a paper that lies in the interests of the group
@@ -40,12 +40,12 @@ Topics of Interests:
 - Software Engineering 
 
 Good Resources:
-- ['Arxiv Sanity'](www.arxiv-sanity.com): a great resource for finding the most relevant papers published on Arxiv. 
-- ['Arxiv Vanity'](www.arxiv-vanity.com): Arxiv Vanity renders Arxiv PDFs in a mobile-friendly HTML format. 
-- ['Depth First Learning'](www.depthfirstlearning.com): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality explanations of ML research concepts.
-- ['Distill.pub'](distill.pub): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality blogs and explanations of ML research concepts. 
-- ['Berkeley AI Research Blog'](www.bair.berkeley.edu/blog): A great resource for high-quality blogs written by Berkeley ML researchers.
-- ['r/MachineLearning'](www.reddit.com/r/machinelearning): Reddit community for discussions on ML.
+- [Arxiv Sanity](www.arxiv-sanity.com): a great resource for finding the most relevant papers published on Arxiv. 
+- [Arxiv Vanity](www.arxiv-vanity.com): Arxiv Vanity renders Arxiv PDFs in a mobile-friendly HTML format. 
+- [Depth First Learning](www.depthfirstlearning.com): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality explanations of ML research concepts.
+- [Distill.pub](distill.pub): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality blogs and explanations of ML research concepts. 
+- [Berkeley AI Research Blog](www.bair.berkeley.edu/blog): A great resource for high-quality blogs written by Berkeley ML researchers.
+- [r/MachineLearning](www.reddit.com/r/machinelearning): Reddit community for discussions on ML.
 
 
 The discussion is limited to 60-90 min. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week. 

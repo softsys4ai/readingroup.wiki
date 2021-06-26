@@ -25,8 +25,6 @@ Guideline for selecting papers:
 * Preferably select a paper in your area and you are confident that you can understand a good part of the paper and can discuss it in depth. 
 * You do not necessarily need to prepare slides for your presentation, I would suggest walking through the paper, but if you prefer to prepare slides, that is also fine.
 
-The discussion is limited to 60-90 min. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week. 
-
 Topics of Interests:
 - Causal AI: e.g., Causal Representation Learning, Causal Inference, Structure Learning
 - Optimization: e.g., Convex, non-Convex, multi-objective, blackbox, active learning
@@ -41,6 +39,16 @@ Topics of Interests:
 - Security of ML: Adversarial ML
 - Software Engineering 
 
+Good Resources:
+- [Arxiv Sanity] (‘www.arxiv-sanity.com’): a great resource for finding the most relevant papers published on Arxiv. 
+- [Arxiv Vanity] (‘www.arxiv-vanity.com’): Arxiv Vanity renders Arxiv PDFs in a mobile-friendly HTML format. 
+- [Depth First Learning] (‘www.depthfirstlearning.com’): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality explanations of ML research concepts.
+- [Distill.pub] (‘distill.pub’): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality blogs and explanations of ML research concepts. 
+- [Berkeley AI Research Blog] (‘www.bair.berkeley.edu/blog’): A great resource for high-quality blogs written by Berkeley ML researchers.
+- r/MachineLearning (‘www.reddit.com/r/machinelearning’): Reddit community for discussions on ML.
+
+
+The discussion is limited to 60-90 min. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week. 
 
 **Time and location: Friday 11:00 am in CSE Department, RM 2265. (We are now e-meeting via Zoom)** 
 

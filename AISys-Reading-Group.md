@@ -12,19 +12,35 @@ The goals of the reading group are:
 * Practice leading group discussions
 
 We follow these simple rules:
-* **Please read the paper before the meeting**
+* **Please read the paper before the meeting; set a 1-2h reminder on your schedule**
 * **Engage in the discussions (ask questions, answer questions, discuss insights, discuss writing style)**
 * **Volunteer for moderating paper**
+* **A 2-min feedback form after each session.
 
 Guideline for selecting papers:
 * Make sure you know the interests of the group, look at previous papers, and select a paper that lies in the interests of the group
-* Make sure the paper is solid with a very high quality preferably published on top venues but could be a preprint from a top researcher which is not published yet.
+* Make sure the paper is solid with a very high quality preferably published on top venues but could be a preprint from a top researcher which is not published yet; or classic papers in AI/ML([examples]('https://www.dropbox.com/sh/i8gcr5j9ykdse1p/AAD3a7QWHwLjVyw9Fc-Tm8_Ra?dl=0')).
 * Do not select your own paper or by an author from the group. We only read papers from others.
 * If you are not sure about the quality or relevance of a paper, please feel free to contact the organizer.
 * Preferably select a paper in your area and you are confident that you can understand a good part of the paper and can discuss it in depth. 
 * You do not necessarily need to prepare slides for your presentation, I would suggest walking through the paper, but if you prefer to prepare slides, that is also fine.
 
-The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week. 
+The discussion is limited to 60-90 min. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week. 
+
+Topics of Interests:
+- Causal AI: e.g., Causal Representation Learning, Causal Inference, Structure Learning
+- Optimization: e.g., Convex, non-Convex, multi-objective, blackbox, active learning
+- Systems: Computer Architecture, Distributed Systems, Serverless, Systems for ML, ML for Systems, AI/ML Hardware, Autonomous Systems
+- Robotics: Robot Learning
+- Cognitive Psychology: Child Learning, anything related to AI/ML
+- AI Systems: Fairness, Trusts, Bias
+- Classical AI: Search, Planning
+- Reinforcement Learning
+- Deep Learning: Theory, Architecture
+- Theory of ML
+- Security of ML: Adversarial ML
+- Software Engineering 
+
 
 **Time and location: Friday 11:00 am in CSE Department, RM 2265. (We are now e-meeting via Zoom)** 
 

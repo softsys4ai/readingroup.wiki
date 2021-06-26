@@ -4,20 +4,20 @@ The paper reading group meets weekly during the Fall, Spring, and Summer semeste
 
 Each week we will discuss a different paper. The paper to discuss is announced about one week in advance by the organizer. All participants are expected to read the paper before the meeting. It is recommended to take notes about insights, questions, and other points potentially worth discussing.
 
-The goals of the reading group are:
+**The goals of the reading group are:**
 
 * Critical reflection on scientific work
 * Practice reading and argumentation strategies
 * Exposure to a broad range of research topics
 * Practice leading group discussions
 
-We follow these simple rules:
+**We follow these simple rules:**
 * **Please read the paper before the meeting; set a 1-2h reminder on your schedule**
 * **Engage in the discussions (ask questions, answer questions, discuss insights, discuss writing style)**
 * **Volunteer for moderating paper**
 * **A 2-min feedback form after each session**
 
-Guideline for selecting papers:
+**Guideline for selecting papers:**
 * Make sure you know the interests of the group, look at previous papers, and select a paper that lies in the interests of the group
 * Make sure the paper is solid with a very high quality preferably published on top venues but could be a preprint from a top researcher which is not published yet; or classic papers in AI/ML([examples]('https://www.dropbox.com/sh/i8gcr5j9ykdse1p/AAD3a7QWHwLjVyw9Fc-Tm8_Ra?dl=0')).
 * Do not select your own paper or by an author from the group. We only read papers from others.
@@ -25,7 +25,7 @@ Guideline for selecting papers:
 * Preferably select a paper in your area and you are confident that you can understand a good part of the paper and can discuss it in depth. 
 * You do not necessarily need to prepare slides for your presentation, I would suggest walking through the paper, but if you prefer to prepare slides, that is also fine.
 
-Topics of Interests:
+**Topics of Interests:**
 - Causal AI: e.g., Causal Representation Learning, Causal Inference, Structure Learning
 - Optimization: e.g., Convex, non-Convex, multi-objective, blackbox, active learning
 - Systems: Computer Architecture, Distributed Systems, Serverless, Systems for ML, ML for Systems, AI/ML Hardware, Autonomous Systems
@@ -39,7 +39,7 @@ Topics of Interests:
 - Security of ML: Adversarial ML
 - Software Engineering 
 
-Good Resources:
+**Good Resources:**
 - [Arxiv Sanity](www.arxiv-sanity.com): a great resource for finding the most relevant papers published on Arxiv. 
 - [Arxiv Vanity](www.arxiv-vanity.com): Arxiv Vanity renders Arxiv PDFs in a mobile-friendly HTML format. 
 - [Depth First Learning](www.depthfirstlearning.com): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality explanations of ML research concepts.

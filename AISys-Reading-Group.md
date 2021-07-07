@@ -83,7 +83,7 @@ TBD\
 **Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
 
 ## July 9, 2021
-TBD\
+['Adversarial Robustness through the Lens of Causality'](https://arxiv.org/pdf/2106.06196.pdf)\
 **Moderator: Fatemeh; email: ghofrani_fatemeh@yahoo.com**
 
 ## July 2, 2021

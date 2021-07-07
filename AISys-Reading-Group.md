@@ -84,6 +84,7 @@ TBD\
 
 ## July 9, 2021
 ['Adversarial Robustness through the Lens of Causality'](https://arxiv.org/pdf/2106.06196.pdf)\
+Yonggang Zhang, Mingming Gong, Tongliang Liu, Gang Niu, Xinmei Tian, Bo Han, Bernhard Schölkopf, and Kun Zhang\
 **Moderator: Fatemeh; email: ghofrani_fatemeh@yahoo.com**
 
 ## July 2, 2021

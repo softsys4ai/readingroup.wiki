@@ -75,8 +75,9 @@ Inductive Bias for Large Language Models\
 **Moderator: Bharat; email: bjoshi@email.sc.edu**
 
 ## July 23, 2021
-TBD\
-**Moderator: Mahdi; email: msharifi@email.sc.edu**
+['The Causal-Neural Connection: Expressiveness, Learnability, and Inference'](https://arxiv.org/abs/2107.00793\
+Kevin Xia, Kai-Zhan Lee, Yoshua Bengio, Elias Bareinboim\
+**Moderator: Mohammad, Pooyan, Mahdi; email: msharifi@email.sc.edu**
 
 ## July 16, 2021
 ['DEEP LEARNING FOR SYMBOLIC MATHEMATICS'](https://arxiv.org/pdf/1912.01412.pdf)\

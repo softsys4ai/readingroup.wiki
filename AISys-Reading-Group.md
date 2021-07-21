@@ -75,7 +75,7 @@ Inductive Bias for Large Language Models\
 **Moderator: Bharat; email: bjoshi@email.sc.edu**
 
 ## July 23, 2021
-['The Causal-Neural Connection: Expressiveness, Learnability, and Inference'](https://arxiv.org/abs/2107.00793\
+['The Causal-Neural Connection: Expressiveness, Learnability, and Inference'](https://arxiv.org/abs/2107.00793)\
 Kevin Xia, Kai-Zhan Lee, Yoshua Bengio, Elias Bareinboim\
 **Moderator: Mohammad, Pooyan, Mahdi; email: msharifi@email.sc.edu**
 

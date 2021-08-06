@@ -67,7 +67,7 @@ Slack for the reading group(join to communicate with the group members):
 # Agenda
 
 ## Aug 13, 2021
-Inductive Bias for Large Language Models\
+Examining the Inductive Bias of Neural Language Models with Artificial Languages(https://arxiv.org/abs/2106.01044)\
 **Moderator: Bharat; email: bjoshi@email.sc.edu**
 
 ## Aug 6, 2021

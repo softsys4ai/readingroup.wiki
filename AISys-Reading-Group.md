@@ -67,13 +67,14 @@ Slack for the reading group(join to communicate with the group members):
 # Agenda
 
 ## Aug 13, 2021
-Examining the Inductive Bias of Neural Language Models with Artificial Languages(https://arxiv.org/abs/2106.01044)\
+['Examining the Inductive Bias of Neural Language Models with Artificial Languages'](https://arxiv.org/abs/2106.01044)\
+Jennifer C. White, Ryan Cotterell\
 **Moderator: Bharat; email: bjoshi@email.sc.edu**
 
 ## Aug 6, 2021
 ['The Causal-Neural Connection: Expressiveness, Learnability, and Inference'](https://arxiv.org/abs/2107.00793)\
 Kevin Xia, Kai-Zhan Lee, Yoshua Bengio, Elias Bareinboim\
-**Moderator: Mohammad, Pooyan, Mahdi; email: Mpjamshid@cse.sc.edu*
+**Moderator: Mohammad, Pooyan, Mahdi; email: Mpjamshid@cse.sc.edu**
 
 ## July 30, 2021
 ['Decision Transformer: Reinforcement Learning via Sequence Modeling'](https://arxiv.org/abs/2106.01345)\

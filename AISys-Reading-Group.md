@@ -66,6 +66,11 @@ Slack for the reading group(join to communicate with the group members):
 
 # Agenda
 
+## Aug 20, 2021
+['Neural Network Attributions: A Causal Perspective'](https://arxiv.org/abs/1902.02302)\
+Aditya Chattopadhyay, Piyushi Manupriya, Anirban Sarkar, Vineeth N Balasubramanian\
+**Moderator: Mahdi; email: msharifi@email.sc.edu**
+
 ## Aug 13, 2021
 ['Examining the Inductive Bias of Neural Language Models with Artificial Languages'](https://arxiv.org/abs/2106.01044)\
 Jennifer C. White, Ryan Cotterell\

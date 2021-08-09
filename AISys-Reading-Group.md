@@ -72,9 +72,9 @@ Aditya Chattopadhyay, Piyushi Manupriya, Anirban Sarkar, Vineeth N Balasubramani
 **Moderator: Mahdi; email: msharifi@email.sc.edu**
 
 ## Aug 13, 2021
-['Examining the Inductive Bias of Neural Language Models with Artificial Languages'](https://arxiv.org/abs/2106.01044)\
-Jennifer C. White, Ryan Cotterell\
-**Moderator: Bharat; email: bjoshi@email.sc.edu**
+['Pretrained Transformers as Universal Computation Engines'](https://arxiv.org/abs/2103.05247)\
+Kevin Lu, Aditya Grover, Pieter Abbeel, Igor Mordatch\
+**Moderator: Kallol & Modar; email: kallol.roy@ut.ee**
 
 ## Aug 6, 2021
 ['The Causal-Neural Connection: Expressiveness, Learnability, and Inference'](https://arxiv.org/abs/2107.00793)\

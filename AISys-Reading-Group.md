@@ -66,6 +66,11 @@ Slack for the reading group(join to communicate with the group members):
 
 # Agenda
 
+## Aug 25, 2021
+['Vision-based estimation of driving energy for planetary rovers using deep learning and terram'](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8764007&casa_token=M0OFn43MduIAAAAA:xvrRLq1tCGQg2B9OqHVC1OAGKUjYI9ayiPOOdFU7SJVM5iaUQy49V-5lY4vCzDk708t9AuIqnu8)\
+Shoya Higa , Yumi Iwashita , Kyohei Otsu , Masahiro Ono, Olivier Lamarre, Annie Didier, and Mark Hoffmann\
+**Moderator: Abir; email: mhossen@email.sc.edu**
+
 ## Aug 20, 2021
 ['Neural Network Attributions: A Causal Perspective'](https://arxiv.org/abs/1902.02302)\
 Aditya Chattopadhyay, Piyushi Manupriya, Anirban Sarkar, Vineeth N Balasubramanian\

@@ -66,6 +66,10 @@ Slack for the reading group(join to communicate with the group members):
 
 # Agenda
 
+## Sept 10, 2021
+['Counterfactual Off-Policy Evaluation with Gumbel-Max Structural Causal Models'](https://arxiv.org/pdf/1905.05824.pdf)\
+**Moderator: Kimia; email: kimianoorbakhsh@gmail.com**
+
 ## Aug 27, 2021
 ['Vision-based estimation of driving energy for planetary rovers using deep learning and terram'](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8764007&casa_token=M0OFn43MduIAAAAA:xvrRLq1tCGQg2B9OqHVC1OAGKUjYI9ayiPOOdFU7SJVM5iaUQy49V-5lY4vCzDk708t9AuIqnu8)\
 Shoya Higa , Yumi Iwashita , Kyohei Otsu , Masahiro Ono, Olivier Lamarre, Annie Didier, and Mark Hoffmann\

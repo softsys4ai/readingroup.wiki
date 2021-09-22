@@ -68,7 +68,7 @@ Slack for the reading group(join to communicate with the group members):
 
 ## Sept 24, 2021
 ['Desiderata for Representation Learning: A Causal Perspective'](https://arxiv.org/abs/2109.03795)\
-**Moderator: Dr. Mohsen Amini Salehi; email: amini@louisiana.edu**
+**Moderator: Mohsen Rezapour; email: mohsenrzp@gmail.com**
 
 ## Sept 10, 2021
 ['Counterfactual Off-Policy Evaluation with Gumbel-Max Structural Causal Models'](https://arxiv.org/pdf/1905.05824.pdf)\

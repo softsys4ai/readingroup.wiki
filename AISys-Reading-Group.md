@@ -66,6 +66,10 @@ Slack for the reading group(join to communicate with the group members):
 
 # Agenda
 
+## Oct 1, 2021
+['Desiderata for Representation Learning: A Causal Perspective'](https://arxiv.org/abs/2109.03795)\
+**Moderator: Mohsen Rezapour; email: mohsenrzp@gmail.com**
+
 ## Sept 24, 2021
 ['Desiderata for Representation Learning: A Causal Perspective'](https://arxiv.org/abs/2109.03795)\
 **Moderator: Mohsen Rezapour; email: mohsenrzp@gmail.com**

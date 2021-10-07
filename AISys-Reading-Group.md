@@ -66,6 +66,10 @@ Slack for the reading group(join to communicate with the group members):
 
 # Agenda
 
+## Oct 8, 2021
+['A Simple Framework for Contrastive Learning of Visual Representations'](https://arxiv.org/pdf/2002.05709v3.pdf)\
+**Moderator: Fatemeh; email: ghofrani@email.sc.edu**
+
 ## Oct 1, 2021
 ['Desiderata for Representation Learning: A Causal Perspective'](https://arxiv.org/abs/2109.03795)\
 **Moderator: Mohsen Rezapour; email: mohsenrzp@gmail.com**

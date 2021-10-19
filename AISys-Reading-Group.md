@@ -65,6 +65,13 @@ Slack for the reading group(join to communicate with the group members):
 
 
 # Agenda
+## Oct 15, 2021
+['Neural Bootstrapper'](https://arxiv.org/pdf/2010.01051.pdf)\
+**Moderator: Minsuk Shin; email: mshin@mailbox.sc.edu**
+
+## Oct 15, 2021
+['Accelerating Reinforcement Learning with Learned Skill Priors'](https://arxiv.org/pdf/2010.11944.pdf)\
+**Moderator: Jianhai; email: suj@email.sc.edu**
 
 ## Oct 8, 2021
 ['A Simple Framework for Contrastive Learning of Visual Representations'](https://arxiv.org/pdf/2002.05709v3.pdf)\

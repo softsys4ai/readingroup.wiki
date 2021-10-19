@@ -65,7 +65,7 @@ Slack for the reading group(join to communicate with the group members):
 
 
 # Agenda
-## Oct 15, 2021
+## Oct 22, 2021
 ['Neural Bootstrapper'](https://arxiv.org/pdf/2010.01051.pdf)\
 **Moderator: Minsuk Shin; email: mshin@mailbox.sc.edu**
 

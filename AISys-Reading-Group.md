@@ -65,6 +65,11 @@ Slack for the reading group(join to communicate with the group members):
 
 
 # Agenda
+## Oct 29, 2021
+['Argus: Debugging Performance Issues in Modern Desktop Applications with Annotated Causal Tracing'](https://www.cs.jhu.edu/~huang/paper/argus-atc21.pdf)\
+**Moderator: Shahriar; email: mshin@mailbox.sc.edu**
+
+
 ## Oct 22, 2021
 ['Neural Bootstrapper'](https://arxiv.org/pdf/2010.01051.pdf)\
 **Moderator: Minsuk Shin; email: mshin@mailbox.sc.edu**

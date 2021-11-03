@@ -53,12 +53,12 @@ The discussion is limited to 60-90 min. The discussion is lead by a moderator, w
 **Time and location: Friday 11:00 AM (EST), zoom [Join meeting](https://zoom.us/j/5383252090?pwd=eVZRMnMrTFFCQ0lCSnhDdUVPS1Btdz09)** 
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* **Contact person: Abir(mhossen@email.sc.edu)**
+* **Contact person: Abir (mhossen@email.sc.edu)**
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
 
-Slack for the reading group(join to communicate with the group members):
+Slack for the reading group (join to communicate with the group members):
 
 * **[Join the Slack](https://join.slack.com/t/slack-9ha7263/shared_invite/zt-rtgldnon-i14KSM1G_FAMIg4Erx6T9g)**
 

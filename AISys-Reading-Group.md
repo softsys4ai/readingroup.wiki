@@ -65,6 +65,15 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Nov 19, 2021
+['Generalizable Machine Learning in Neuroscience Using Graph Neural Networks'](https://www.frontiersin.org/articles/10.3389/frai.2021.618372/full)\
+**Moderator: Chrisogonas; email: odhiambo@email.sc.edu**
+
+## Nov 5, 2021
+['Where and What? Examining Interpretable Disentangled Representations'](https://openaccess.thecvf.com/content/CVPR2021/papers/Zhu_Where_and_What_Examining_Interpretable_Disentangled_Representations_CVPR_2021_paper.pdf)\
+**Moderator: Zahra; email: nabizadehz@gmail.com**
+
+
 ## Oct 29, 2021
 ['Argus: Debugging Performance Issues in Modern Desktop Applications with Annotated Causal Tracing'](https://www.cs.jhu.edu/~huang/paper/argus-atc21.pdf)\
 **Moderator: Shahriar; email: miqbal@email.sc.edu**

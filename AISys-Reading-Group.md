@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Dec 3, 2021
+['Chameleon: Adaptive code optimization for expedited deep neural network compilation'](https://arxiv.org/pdf/2001.08743.pdf)\
+**Moderator: Hossein; email: ahmadvand12@gmail.com**
+
 ## Nov 19, 2021
 ['Generalizable Machine Learning in Neuroscience Using Graph Neural Networks'](https://www.frontiersin.org/articles/10.3389/frai.2021.618372/full)\
 **Moderator: Chrisogonas; email: odhiambo@email.sc.edu**

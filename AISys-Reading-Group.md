@@ -66,7 +66,7 @@ Slack for the reading group (join to communicate with the group members):
 
 # Agenda
 ## Dec 17, 2021
-['TinyTL: Reduce Memory, Not Parameters for Efficient On-Device Learning'](81f7acabd411274fcf65ce2070ed568a-Paper.pdf (neurips.cc))\
+['TinyTL: Reduce Memory, Not Parameters for Efficient On-Device Learning'](https://proceedings.neurips.cc/paper/2020/file/81f7acabd411274fcf65ce2070ed568a-Paper.pdf)\
 **Moderator: Nasrin; email: nasrin.imanpour@gmail.com**
 
 ## Dec 3, 2021

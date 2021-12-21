@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Dec 24, 2021
+['Contrastive Learning with Adversarial Examples'](https://arxiv.org/pdf/2010.12050.pdf)\
+**Moderator: Fatemeh; email: ghofrani@email.sc.edu**
+
 ## Dec 17, 2021
 ['TinyTL: Reduce Memory, Not Parameters for Efficient On-Device Learning'](https://proceedings.neurips.cc/paper/2020/file/81f7acabd411274fcf65ce2070ed568a-Paper.pdf)\
 **Moderator: Nasrin; email: nasrin.imanpour@gmail.com**

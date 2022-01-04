@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Jan 7, 2022
+['Explainable Reinforcement Learning through a Causal Lens'](https://arxiv.org/pdf/1905.10958v1.pdf)\
+**Moderator: Jianhai; email: suj@email.sc.edu**
+
 ## Dec 24, 2021
 ['Contrastive Learning with Adversarial Examples'](https://arxiv.org/pdf/2010.12050.pdf)\
 **Moderator: Fatemeh; email: ghofrani@email.sc.edu**

@@ -69,7 +69,7 @@ Slack for the reading group (join to communicate with the group members):
 ['Neurips 2021 discussion: All to read: *** Key Papers ***
 Awards: https://blog.neurips.cc/2021/11/30/announcing-the-neurips-2021-award-recipients/
 A summary post-conference:'](https://towardsdatascience.com/neurips-2021-10-papers-you-shouldnt-miss-80f9c0793a3a)\
-**Moderators: Biplav and Pooyan; emails: bipolav.s@sc.edu, pjamshid@cse.sc.edu**
+**Moderators: Biplav and Pooyan; emails: biplav.s@sc.edu, pjamshid@cse.sc.edu**
 
 ## Jan 7, 2022
 ['Explainable Reinforcement Learning through a Causal Lens'](https://arxiv.org/pdf/1905.10958v1.pdf)\

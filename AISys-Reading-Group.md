@@ -68,7 +68,7 @@ Slack for the reading group (join to communicate with the group members):
 ## Jan 28, 2022
 ['Causal Navigation by
 Continuous-time Neural Networks
-'](https://arxiv.org/pdf/1906.12340.pdf)\
+'](https://proceedings.neurips.cc/paper/2021/file/67ba02d73c54f0b83c05507b7fb7267f-Paper.pdf)\
 **Moderator: Morteza; email: mmaleki@email.sc.edu**
 
 ## Jan 21, 2022

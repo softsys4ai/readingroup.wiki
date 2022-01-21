@@ -65,6 +65,18 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Jan 28, 2022
+['Causal Navigation by
+Continuous-time Neural Networks
+'](https://arxiv.org/pdf/1906.12340.pdf)\
+**Moderator: Morteza; email: mmaleki@email.sc.edu**
+
+## Jan 21, 2022
+['Using Self-Supervised Learning Can Improve Model
+Robustness and Uncertainty
+'](https://arxiv.org/pdf/1906.12340.pdf)\
+**Moderator: Fatemeh; email: ghofrani@email.sc.edu**
+
 ## Jan 14, 2022
 ['Neurips 2021 discussion: All to read: *** Key Papers ***
 Awards: https://blog.neurips.cc/2021/11/30/announcing-the-neurips-2021-award-recipients/

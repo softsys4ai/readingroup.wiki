@@ -65,6 +65,11 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Feb 4, 2022
+['Enchanted Determinism: Power without Responsibility in Artificial Intelligence
+'](https://www.researchgate.net/publication/338486570_Enchanted_Determinism_Power_without_Responsibility_in_Artificial_Intelligence)\
+**Moderator: Gartley; email: gartley@email.sc.edu**
+
 ## Jan 28, 2022
 ['Causal Navigation by
 Continuous-time Neural Networks

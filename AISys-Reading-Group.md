@@ -65,6 +65,16 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Feb 18, 2022
+['Dynamic Causal Bayesian Optimization
+'](https://arxiv.org/pdf/2110.13891.pdf)\
+**Moderator: Shahriar; email: miqbal@email.sc.edu**
+
+## Feb 11, 2022
+['Rethinking Co-design of Neural Architectures and Hardware Accelerators
+'](https://arxiv.org/pdf/2102.08619.pdf)\
+**Moderator: Elaheh; email: elahe.hosseinkhani@gmail.com**
+
 ## Feb 4, 2022
 ['Enchanted Determinism: Power without Responsibility in Artificial Intelligence
 '](https://www.researchgate.net/publication/338486570_Enchanted_Determinism_Power_without_Responsibility_in_Artificial_Intelligence)\

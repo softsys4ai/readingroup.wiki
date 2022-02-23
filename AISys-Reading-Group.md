@@ -65,10 +65,14 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Feb 25, 2022
+['Causal Markov Decision Processes: Learning Good Interventions
+Efficiently'](https://arxiv.org/pdf/2102.07663.pdf)\
+**Moderator: Sonam; email: SKHARADE@mailbox.sc.edu**
+
 ## Feb 18, 2022
-['Dynamic Causal Bayesian Optimization
-'](https://arxiv.org/pdf/2110.13891.pdf)\
-**Moderator: Shahriar; email: miqbal@email.sc.edu**
+Brainstorming and Discussion\
+**Moderator: Pooyan; email: pjamshid@cse.sc.edu**
 
 ## Feb 11, 2022
 ['Rethinking Co-design of Neural Architectures and Hardware Accelerators

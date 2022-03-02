@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Mar 4, 2022
+['Dynamic Causal Bayesian Optimization'](https://arxiv.org/pdf/2110.13891.pdf)\
+**Moderator: Shahriar; email: miqbal@email.sc.edu**
+
 ## Feb 25, 2022
 ['Causal Markov Decision Processes: Learning Good Interventions
 Efficiently'](https://arxiv.org/pdf/2102.07663.pdf)\

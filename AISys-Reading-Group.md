@@ -65,6 +65,14 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Mar 25, 2022
+['Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks'](http://proceedings.mlr.press/v70/finn17a/finn17a.pdf)\
+**Moderator: Abhinav; email: abhinav.sharma@iiitg.ac.in**
+
+## Mar 18, 2022
+['Multiple Randomization Designs'](https://arxiv.org/pdf/2112.13495.pdf)\
+**Moderator: Morteza; email: mmaleki@email.sc.edu**
+
 ## Mar 4, 2022
 ['Dynamic Causal Bayesian Optimization'](https://arxiv.org/pdf/2110.13891.pdf)\
 **Moderator: Shahriar; email: miqbal@email.sc.edu**

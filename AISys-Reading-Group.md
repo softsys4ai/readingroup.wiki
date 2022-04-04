@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Apr 1, 2022
+['A channel hopping based defense method against primary user emulation attack in cognitive radio networks'](https://www.sciencedirect.com/science/article/abs/pii/S0140366419305031?dgcid=rss_sd_all&utm_campaign=RESR_MRKT_Researcher_inbound&utm_medium=referral&utm_source=researcher_app)\
+**Moderator: Arash; email: ahmadfard@shirazu.ac.ir**
+
 ## Mar 25, 2022
 ['Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks'](http://proceedings.mlr.press/v70/finn17a/finn17a.pdf)\
 **Moderator: Abhinav; email: abhinav.sharma@iiitg.ac.in**

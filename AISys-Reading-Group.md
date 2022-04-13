@@ -65,6 +65,15 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Apr 15, 2022
+['How to Design AI for Social Good: Seven Essential Factors'](https://link.springer.com/content/pdf/10.1007/s11948-020-00213-5.pdf)\
+**Moderator: Elizabet; email: eks2@email.sc.edu**
+
+## Apr 8, 2022
+['Causal Reinforcement Learning
+using Observational and Interventional Data'](https://arxiv.org/pdf/2106.14421.pdf)\
+**Moderator: Sonam; email: SKHARADE@mailbox.sc.edu **
+
 ## Apr 1, 2022
 ['A channel hopping based defense method against primary user emulation attack in cognitive radio networks'](https://www.sciencedirect.com/science/article/abs/pii/S0140366419305031?dgcid=rss_sd_all&utm_campaign=RESR_MRKT_Researcher_inbound&utm_medium=referral&utm_source=researcher_app)\
 **Moderator: Arash; email: ahmadfard@shirazu.ac.ir**

@@ -65,6 +65,14 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## Mar 18, 2022
+['Bayesian Spillover Graphs for Dynamic Networks'](https://arxiv.org/pdf/2203.01912.pdf)\
+**Moderator: Morteza; email: mmaleki@email.sc.edu**
+
+## May 6, 2022
+['INFaaS: Automated Model-less Inference Serving'](https://www.usenix.org/system/files/atc21-romero.pdf)\
+**Moderator: Saeid; email: s.ghafouri@qmul.ac.uk**
+
 ## Apr 15, 2022
 ['How to Design AI for Social Good: Seven Essential Factors'](https://link.springer.com/content/pdf/10.1007/s11948-020-00213-5.pdf)\
 **Moderator: Elizabet; email: eks2@email.sc.edu**

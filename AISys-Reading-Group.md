@@ -53,7 +53,7 @@ The discussion is limited to 60-90 min. The discussion is lead by a moderator, w
 **Time and location: Friday 11:00 AM (EST)
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* **Contact person: Fatemeh (ghofrani@email.sc.edu)**
+* **Contact person: Sonam (SKHARADE@mailbox.sc.edu)**
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.

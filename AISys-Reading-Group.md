@@ -65,9 +65,27 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
-## Mar 18, 2022
-['Bayesian Spillover Graphs for Dynamic Networks'](https://arxiv.org/pdf/2203.01912.pdf)\
-**Moderator: Morteza; email: mmaleki@email.sc.edu**
+
+## July 1, 2022
+['DUAL LOTTERY TICKET HYPOTHESIS'](https://arxiv.org/pdf/2203.04248.pdf)\
+**Moderator: Nasrin; email: imanpour@email.sc.edu**
+
+## June 24, 2022
+['Robust Contrastive Learning Using Negative Samples
+with Diminished Semantics'](https://songweige.github.io/papers/Contrastive-Learning-with-Non-Semantic-Negatives.pdf)\
+**Moderator: Fatemeh; email: ghofrani@email.sc.edu**
+
+## June 17, 2022
+['Sampling-Based Robust Control of Autonomous Systems with Non-Gaussian Noise'](https://arxiv.org/pdf/2110.12662.pdf)\
+**Moderator: Sonam; email: skharade@mailbox.sc.edu**
+
+## June 10, 2022
+['Uniform Consistency in Causal Inference'](https://www.jstor.org/stable/30042062?seq=1)\
+**Moderator: Marco; email: MGV@cse.sc.edu**
+
+## May 27, 2022
+['Pareto Curves for Probabilistic Model Checking'](https://arxiv.org/pdf/1206.6295.pdf)\
+**Moderator: Sonam; email: skharade@mailbox.sc.edu**
 
 ## May 6, 2022
 ['INFaaS: Automated Model-less Inference Serving'](https://www.usenix.org/system/files/atc21-romero.pdf)\

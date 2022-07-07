@@ -66,6 +66,10 @@ Slack for the reading group (join to communicate with the group members):
 
 # Agenda
 
+## July 8, 2022
+['Concave Utility Reinforcement Learning with Convex Constraints'](https://arxiv.org/pdf/2109.05439.pdf)\
+**Moderator: Mridul Agarwal; email: agarw180@purdue.edu**
+
 ## July 1, 2022
 ['DUAL LOTTERY TICKET HYPOTHESIS'](https://arxiv.org/pdf/2203.04248.pdf)\
 **Moderator: Nasrin; email: imanpour@email.sc.edu**

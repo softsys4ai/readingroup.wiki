@@ -65,6 +65,9 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## July 15, 2022
+['Lifelong Dynamic Optimization for Self-Adaptive Systems: Fact or Fiction?'](https://arxiv.org/pdf/2201.07096.pdf)\
+**Moderator: Shahriar; email: MIQBAL@email.sc.edu**
 
 ## July 8, 2022
 ['Concave Utility Reinforcement Learning with Convex Constraints'](https://arxiv.org/pdf/2109.05439.pdf)\

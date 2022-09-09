@@ -53,7 +53,7 @@ The discussion is limited to 60-90 min. The discussion is lead by a moderator, w
 **Time and location: Friday 11:00 AM (EST)
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* **Contact person: Sonam (SKHARADE@mailbox.sc.edu)**
+* **Contact person: Sonam (imanpour@email.sc.edu)**
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
@@ -65,6 +65,14 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## September 9, 2022
+['Winning the Lottery Ahead of Time: Efficient Early Network Pruning'] https://proceedings.mlr.press/v162/rachwan22a/rachwan22a.pdf)\
+**Moderator: Nasrin; email: imanpour@email.sc.edu**
+
+## September 2, 2022
+['Training Behavior of Sparse Neural Network Topologies'](https://arxiv.org/pdf/1810.00299.pdf)\
+**Moderator: Nasrin; email: imanpour@email.sc.edu**
+
 ## July 15, 2022
 ['Lifelong Dynamic Optimization for Self-Adaptive Systems: Fact or Fiction?'](https://arxiv.org/pdf/2201.07096.pdf)\
 **Moderator: Shahriar; email: MIQBAL@email.sc.edu**

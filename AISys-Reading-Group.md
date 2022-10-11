@@ -53,7 +53,7 @@ The discussion is limited to 60-90 min. The discussion is lead by a moderator, w
 **Time and location: Friday 11:00 AM (EST)
 
 * Organizer: Pooyan Jamshidi (pjamshid@cse.sc.edu)
-* **Contact person: Sonam (imanpour@email.sc.edu)**
+* **Contact person: Nasrin (imanpour@email.sc.edu)**
 
 Subscribe for announcements: 
 * **mailing list:** `systems-ml-readinggroup@mail.cse.sc.edu` by sending an email to the organizer.
@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## October 7, 2022
+['Can Humans Be out of the Loop?'](https://causalai.net/r64.pdf)\
+**Moderator: Sonam; email: skharade@mailbox.sc.edu**
+
 ## September 16, 2022
 ['MULTI-OBJECTIVE OPTIMIZATION BY LEARNING SPACE PARTITIONS'](https://openreview.net/pdf?id=FlwzVjfMryn)\
 **Moderator: Shahriar; email: miqbal@email.sc.edu**

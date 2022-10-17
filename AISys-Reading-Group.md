@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## October 14, 2022
+['Near-Optimal Multi-Perturbation Experimental Design for Causal Structure Learning'](https://arxiv.org/pdf/2105.14024.pdf)\
+**Moderator: Morteza; email: mmaleki@email.sc.edu**
+
 ## October 7, 2022
 ['Can Humans Be out of the Loop?'](https://causalai.net/r64.pdf)\
 **Moderator: Sonam; email: skharade@mailbox.sc.edu**

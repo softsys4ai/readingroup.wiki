@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## October 21, 2022
+['Morphling: Fast, Near-Optimal Auto-Configuration for Cloud-Native Model Serving'](https://dl.acm.org/doi/abs/10.1145/3472883.3486987)\
+**Moderator: Saeid; email: ghafouri@mailbox.sc.edu**
+
 ## October 14, 2022
 ['Near-Optimal Multi-Perturbation Experimental Design for Causal Structure Learning'](https://arxiv.org/pdf/2105.14024.pdf)\
 **Moderator: Morteza; email: mmaleki@email.sc.edu**

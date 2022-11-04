@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## November 4, 2022
+['Active Bayesian Causal Inference'](https://arxiv.org/pdf/2206.02063.pdf)\
+**Moderator: Morteza; email: mmaleki@email.sc.edu**
+
 ## October 21, 2022
 ['Morphling: Fast, Near-Optimal Auto-Configuration for Cloud-Native Model Serving'](https://dl.acm.org/doi/abs/10.1145/3472883.3486987)\
 **Moderator: Saeid; email: ghafouri@mailbox.sc.edu**
@@ -76,6 +80,10 @@ Slack for the reading group (join to communicate with the group members):
 ## October 7, 2022
 ['Can Humans Be out of the Loop?'](https://causalai.net/r64.pdf)\
 **Moderator: Sonam; email: skharade@mailbox.sc.edu**
+
+## September 23, 2022
+['Kraken : Adaptive Container Provisioning forDeploying Dynamic DAGs in Serverless Platforms'](https://dl.acm.org/doi/pdf/10.1145/3472883.3486992)\
+**Moderator: Iftakhar; email: iahmad@email.sc.edu**
 
 ## September 16, 2022
 ['MULTI-OBJECTIVE OPTIMIZATION BY LEARNING SPACE PARTITIONS'](https://openreview.net/pdf?id=FlwzVjfMryn)\

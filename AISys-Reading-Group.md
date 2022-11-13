@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## November 11, 2022
+['Deep Residual Learning for Image Recognition'](https://arxiv.org/pdf/1512.03385.pdf)\
+**Moderator: Fatemeh; email: ghofrani@email.sc.edu**
+
 ## November 4, 2022
 ['Active Bayesian Causal Inference'](https://arxiv.org/pdf/2206.02063.pdf)\
 **Moderator: Morteza; email: mmaleki@email.sc.edu**

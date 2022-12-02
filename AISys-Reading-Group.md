@@ -65,6 +65,14 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## December 2, 2022
+['A layered framework for root cause diagnosis of microservices'](https://ieeexplore.ieee.org/document/9685494)\
+**Moderator: Iftakhar; email: iahmad@email.sc.edu**
+
+## November 18, 2022
+['Improving Adversarial Robustness via Promoting Ensemble Diversity'](http://proceedings.mlr.press/v97/pang19a/pang19a.pdf)\
+**Moderator: Mehdi; email: yaghouti@mailbox.sc.edu**
+
 ## November 11, 2022
 ['Deep Residual Learning for Image Recognition'](https://arxiv.org/pdf/1512.03385.pdf)\
 **Moderator: Fatemeh; email: ghofrani@email.sc.edu**

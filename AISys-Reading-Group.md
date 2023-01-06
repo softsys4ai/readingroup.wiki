@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## December 16, 2022
+['Active Feature Acquisition with Generative Surrogate Models'](https://icml.cc/virtual/2021/spotlight/10534)\
+**Moderator: Hung-Tien; email: hungtien@email.sc.edu**
+
 ## December 2, 2022
 ['A layered framework for root cause diagnosis of microservices'](https://ieeexplore.ieee.org/document/9685494)\
 **Moderator: Iftakhar; email: iahmad@email.sc.edu**

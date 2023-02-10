@@ -40,7 +40,7 @@ Each week we will discuss a different paper. The paper to discuss is announced a
 - Software Engineering 
 
 **Good Resources:**
-- [ArxivSanity](www.arxiv-sanity.com): a great resource for finding the most relevant papers published on Arxiv. 
+* [ArxivSanity](www.arxiv-sanity.com): a great resource for finding the most relevant papers published on Arxiv. 
 - [Arxiv Vanity](www.arxiv-vanity.com): Arxiv Vanity renders Arxiv PDFs in a mobile-friendly HTML format. 
 - [Depth First Learning](www.depthfirstlearning.com): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality explanations of ML research concepts.
 - [Distill.pub](distill.pub): Typically tackling papers that require more background knowledge, DFL is a great resource for very high-quality blogs and explanations of ML research concepts. 

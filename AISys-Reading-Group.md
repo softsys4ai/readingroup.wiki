@@ -65,6 +65,18 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## February 10, 2023
+['Active Bayesian Causal Inference'](https://arxiv.org/pdf/2206.02063.pdf)\
+**Moderator: Sonam; email: skharade@mailbox.sc.edu**
+
+## January 27, 2023
+['H2H: Heterogeneous Model to Heterogeneous System Mapping with Computation and Communication Awareness'](https://arxiv.org/pdf/2204.13852.pdf)\
+**Moderator: Shahriar; email: miqbal@email.sc.edu**
+
+## January 06, 2023
+['FlakeFlagger: Predicting Flakiness Without Rerunning Tests'](https://par.nsf.gov/servlets/purl/10273428)\
+**Moderator: Iftakhar; email: iahmad@email.sc.edu**
+
 ## December 16, 2022
 ['Active Feature Acquisition with Generative Surrogate Models'](https://icml.cc/virtual/2021/spotlight/10534)\
 **Moderator: Hung-Tien; email: hungtien@email.sc.edu**

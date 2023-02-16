@@ -65,6 +65,10 @@ Slack for the reading group (join to communicate with the group members):
 
 
 # Agenda
+## February 17, 2023
+['A TRANSFERABLE APPROACH FOR PARTITIONING MACHINE LEARNING MODELS ON MULTI-CHIP-MODULES'](https://arxiv.org/pdf/2112.04041.pdf)\
+**Moderator: Rasool; email: asharifi@email.sc.edu**
+
 ## February 10, 2023
 ['Active Bayesian Causal Inference'](https://arxiv.org/pdf/2206.02063.pdf)\
 **Moderator: Sonam; email: skharade@mailbox.sc.edu**

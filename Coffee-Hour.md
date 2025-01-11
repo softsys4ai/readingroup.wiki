@@ -1,4 +1,3 @@
-[Discontinued!]
 # Currently, we canceled the Coffee Hour until further notice. You are welcome to participate in Friday's reading group.
 
 **Time and location: Wednesday 11:00 in Zoom**

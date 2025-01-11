@@ -7,7 +7,7 @@ In other words, the goal is to create a space that:
 - Feels rewarding and not like “just another task.”  
 
 #### Time
-Friday at 12 PM EST
+Friday at 12 PM EST (for up to two hours) 
 
 #### Location
 TBD
@@ -15,4 +15,8 @@ TBD
 #### Interested in joining the Reading Group: Foundations & Frontiers of ML?
 Please drop an email to [Pooyan Jamshidi](https://pooyanjamshidi.github.io/) at [email](mailto:pjamshid@cse.sc.edu).
 
+# Agenda
+
+## January 17, 2025
+The main agenda for our first meeting is to decide which [book](https://docs.google.com/document/d/1-NJ0AOMW7oHNLgveFILHwX1lNsLIIAzLsU7H0N8kqJ0/edit?usp=sharing) to start with, so we can begin reading the following week.
 

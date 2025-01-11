@@ -1,3 +1,5 @@
+## Currently, we canceled the Coffee Hour until further notice. You are welcome to participate in Friday's reading group.
+
 **Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!**
 
 The paper reading group meets weekly during the Fall, Spring, and Summer semesters to discuss papers in **artificial intelligence, machine learning, systems, and software engineering**. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.

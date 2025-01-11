@@ -10,8 +10,7 @@ In other words, the **goal** is to create a space that:
 
 **Location:** TBD
 
-#### Interested in joining the Reading Group: Foundations & Frontiers of ML?
-Please drop an email to [Pooyan Jamshidi](https://pooyanjamshidi.github.io/) at [email](mailto:pjamshid@cse.sc.edu).
+**Interested in joining the Reading Group?** Please drop an email to [Pooyan Jamshidi](https://pooyanjamshidi.github.io/) at [email](mailto:pjamshid@cse.sc.edu).
 
 # Agenda
 

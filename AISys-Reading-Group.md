@@ -1,4 +1,4 @@
-## Currently, we canceled the Coffee Hour until further notice. You are welcome to participate in Friday's reading group.
+## As of March 2024, this reading group was discontinued.
 
 **Welcome to [AISys](https://pooyanjamshidi.github.io/AISys/) reading group!**
 

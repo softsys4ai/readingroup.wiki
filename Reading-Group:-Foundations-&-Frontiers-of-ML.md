@@ -9,7 +9,7 @@ In other words, the goal is to create a space that:
 ### Time and Location
 
 ### Interested in joining the Reading Group: Foundations & Frontiers of ML?
-Please drop an email to [Pooyan Jamshidi](https://pooyanjamshidi.github.io/) at [email][(mailto:pjamshid@cse.sc.edu?subject=[reading group] Source Han Sans).
+Please drop an email to [Pooyan Jamshidi](https://pooyanjamshidi.github.io/) at [email][(mailto:pjamshid@cse.sc.edu).
 
 
 ### Objectives of the Reading Group  

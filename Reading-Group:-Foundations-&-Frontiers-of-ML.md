@@ -6,7 +6,7 @@ In other words, the **goal** is to create a space that:
 - Is engaging, inspiring, and driven by member initiative.  
 - Feels rewarding and not like “just another task.”  
 
-**Time:** Friday at 12 PM EST (for up to two hours) 
+**Time:** Friday 4-5 PM EST
 
 **Location:** Innovation Building Center Room # 2265
 

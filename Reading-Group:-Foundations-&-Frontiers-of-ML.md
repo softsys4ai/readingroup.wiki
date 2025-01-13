@@ -8,7 +8,7 @@ In other words, the **goal** is to create a space that:
 
 **Time:** Friday at 12 PM EST (for up to two hours) 
 
-**Location:** TBD
+**Location:** Innovation Building Center Room # 2265
 
 **Interested in joining the Reading Group?** Please drop an email to [Pooyan Jamshidi](https://pooyanjamshidi.github.io/) at [email](mailto:pjamshid@cse.sc.edu).
 
